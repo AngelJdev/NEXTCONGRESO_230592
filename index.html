@@ -1,415 +1,264 @@
-<!doctype html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080d13"><title>NEXT 2026 · Angel de Jesus Baños Tellez</title><style>@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
-:root{--bg:#080d13;--panel:#101820;--ink:#edf3f5;--muted:#8d9ca7;--accent:#6ce6b6;--line:#25333d}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif;background-image:radial-gradient(#27343d65 .7px,transparent .7px);background-size:24px 24px}button,a,textarea{ -webkit-tap-highlight-color:transparent}button{cursor:pointer;background:transparent;color:var(--ink);border:1px solid var(--line);padding:12px 17px;border-radius:7px;font:inherit}button:hover{border-color:var(--accent);color:var(--accent)}button:focus-visible,a:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:4px}header{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 4vw;border-bottom:1px solid var(--line);background:#080d13e8}.brand{display:flex;gap:12px;align-items:center;color:var(--ink);text-decoration:none;font:700 24px 'Space Grotesk',sans-serif;letter-spacing:-1px}.brand-icon{padding:5px 10px;background:var(--accent);color:var(--bg);border-radius:5px}.brand-icon span{font-size:18px}.brand small{display:block;color:var(--muted);font:9px monospace;letter-spacing:2px;margin-top:5px}.year{color:var(--accent);font-weight:400;margin-left:4px}.live,.eyebrow,.hint,.timeline-footer,.stats span,footer,.saved{font:11px monospace;letter-spacing:1.3px}.live{color:var(--muted)}i{display:inline-block;width:6px;height:6px;background:var(--accent);border-radius:50%;margin-right:8px}.tools{display:flex;gap:8px}.tools button{font-size:12px}main{max-width:1440px;margin:auto;padding:0 5vw}.intro{display:flex;justify-content:space-between;align-items:center;padding:64px 0 42px}.eyebrow{color:var(--accent);line-height:1.7}h1,h2,h3{font-family:'Space Grotesk',sans-serif}h1{font-size:clamp(32px,4.3vw,62px);line-height:1.12;letter-spacing:-2.5px;margin:20px 0}em{font-style:normal;color:var(--accent)}.subtitle{color:var(--muted);font-size:15px}.edition{display:flex;align-items:center;gap:20px}.edition strong{font:120px 'Space Grotesk';color:transparent;-webkit-text-stroke:1px #496059}.edition span{font:10px/1.8 monospace;color:var(--muted)}.identity{display:flex;align-items:center;gap:23px;padding:24px 30px;background:linear-gradient(110deg,#15272a,#101820 65%);border:1px solid var(--line);border-radius:12px}.avatar{border:1px solid #4d826c;background:#1b3831;color:var(--accent);font:30px 'Space Grotesk';padding:18px 14px;text-align:center;border-radius:8px}.avatar span{display:block;font:9px monospace;letter-spacing:2px;margin-top:8px}.identity .eyebrow{margin:0}.identity h2{font-size:23px;margin:7px 0}.identity p:last-child{color:var(--muted);font-size:13px;margin:0}.stats{margin-left:auto;display:flex;flex-direction:column;gap:6px;padding-left:24px;border-left:1px solid var(--line)}.stats strong{font:36px 'Space Grotesk';color:var(--accent)}.stats span{font-size:9px;color:var(--muted)}.workspace{padding:55px 0}.section-heading,.day-head{display:flex;justify-content:space-between;align-items:center;gap:16px}.section-heading h2{font-size:27px;margin:7px 0 25px}.hint{color:var(--muted);font-size:10px}nav{display:flex;border-bottom:1px solid var(--line);gap:12px}nav button{display:flex;align-items:center;gap:12px;border:0;border-radius:0;border-bottom:2px solid transparent;flex:1;padding:17px 12px;color:var(--muted);text-align:left}nav button.active{border-bottom-color:var(--accent);color:var(--accent);background:#6ce6b609}nav strong{font:27px 'Space Grotesk'}nav span{font:10px/1.7 monospace}.day-head{margin:28px 0 10px}.day-head h3{font-size:20px;margin:5px 0 0}.day-head .eyebrow{font-size:9px}.day-head button{padding:8px 14px}.track{display:flex;overflow-x:auto;gap:22px;padding:25px 1px 35px;scroll-snap-type:x mandatory;scrollbar-color:#395749 #101820;scrollbar-width:thin;position:relative}.card{flex:0 0 330px;scroll-snap-align:start;position:relative;padding-top:28px}.card:before{content:'';position:absolute;top:5px;left:0;right:-23px;height:1px;background:#39594e}.card:after{content:'';position:absolute;top:0;left:20px;width:9px;height:9px;background:var(--accent);border:3px solid #16372b;border-radius:50%;box-shadow:0 0 16px #6ce6b644}.card button{width:100%;height:260px;text-align:left;background:var(--panel);border-radius:10px;padding:23px;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}.card button:hover{transform:translateY(-4px)}.card-top{display:flex;justify-content:space-between;font:10px monospace;color:var(--accent);gap:8px}.tag{color:var(--muted);font-size:9px}.card h3{font-size:19px;line-height:1.35;margin:20px 0 16px;color:var(--ink)}.speaker{font-size:12px;color:var(--muted);margin-top:auto;line-height:1.5}.card-bottom{display:flex;justify-content:space-between;margin-top:16px;padding-top:12px;border-top:1px solid var(--line);width:100%;font:9px monospace;color:var(--accent)}.timeline-footer{display:flex;justify-content:space-between;color:var(--muted);font-size:9px;margin-top:15px}.commit{display:grid;grid-template-columns:1fr 1.3fr;gap:55px;border-top:1px solid var(--line);padding:40px 0 55px}.commit h2{font-size:37px;margin:12px 0}.commit p:last-child{color:var(--muted);font-size:13px}label{display:block;font-size:13px;color:var(--muted)}textarea{display:block;resize:vertical;width:100%;min-height:100px;margin:10px 0 16px;padding:16px;background:#0b1219;color:var(--ink);border:1px solid var(--line);border-radius:8px;font:14px/1.7 'DM Sans',sans-serif}.commit textarea{min-height:160px}small{font-size:10px}footer{display:flex;justify-content:space-between;gap:20px;padding:24px 0;border-top:1px solid var(--line);font-size:9px;color:var(--muted)}footer b{color:var(--accent)}footer a{color:var(--muted)}dialog{background:var(--panel);color:var(--ink);border:1px solid #39594e;border-radius:16px;padding:35px;width:min(650px,94vw);max-height:90vh}dialog::backdrop{background:#02070ccf;backdrop-filter:blur(7px)}dialog h2{font-size:26px;line-height:1.3}dialog #modalspeaker{color:var(--muted);font-size:13px;line-height:1.6;margin-bottom:24px}.close{float:right;padding:0 10px;font-size:25px;border:0}#done{background:var(--accent);color:#092318;border:0}.saved{color:var(--accent);font-size:9px;line-height:1.8}#printnotes{display:none}@media(max-width:800px){.live,.edition,.hint{display:none}header{padding:18px 5vw;flex-wrap:wrap}.brand{font-size:21px}.tools button{padding:9px;font-size:10px}.intro{padding:35px 0 25px}h1{letter-spacing:-1.4px}.identity{padding:18px;gap:14px;flex-wrap:wrap}.identity h2{font-size:19px}.stats{border:0;margin:0;padding:0;flex-direction:row;align-items:center;gap:15px}.avatar{font-size:22px}.identity p:last-child{font-size:11px}.section-heading h2{font-size:23px}nav{gap:0}nav button{padding:12px 5px;gap:5px;flex-direction:column}nav strong{font-size:24px}nav span{font-size:9px}.card{flex-basis:290px}.card h3{font-size:18px}.commit{grid-template-columns:1fr;gap:15px}.commit h2{font-size:30px}footer{flex-direction:column;line-height:1.8}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}@media print{body{background:white;color:#111;font-size:11pt}header,.workspace,.tools,dialog,footer,.edition{display:none}.intro{padding:0}h1{font-size:25pt}.identity{background:white;border:1px solid #aaa}.identity p,.subtitle,.eyebrow,label,.commit p{color:#333!important}.stats,.avatar{display:none}.commit{display:block;padding:12px 0}textarea{border:0;background:white;color:#111;min-height:0!important}#printnotes{display:block}#printnotes article{break-inside:avoid;border-top:1px solid #aaa;padding:12px 0}#printnotes h3{font-size:13pt}#printnotes p{white-space:pre-wrap}em{color:#222}}
-.attendance{font-size:10px;color:var(--accent);margin:12px 0 0}.card button{height:310px}.attendance-detail{border:1px solid var(--line);padding:15px;margin:15px 0 24px;border-radius:8px}.attendance-detail p,.attendance-notice{font-size:12px;line-height:1.7;color:var(--muted)}.attendance-detail input{accent-color:var(--accent)}
-</style><style>html{scroll-behavior:smooth}.intro{position:relative;overflow:hidden}.intro:after{content:'';position:absolute;width:280px;height:280px;right:6%;top:-100px;border:1px solid #6ce6b625;border-radius:50%;box-shadow:0 0 0 40px #6ce6b605,0 0 0 80px #6ce6b604;animation:orbit 12s ease-in-out infinite;pointer-events:none}.intro h1{animation:arrival .8s both}.identity{animation:arrival 1s .1s both}nav{position:sticky;top:0;z-index:5;background:#080d13ed;backdrop-filter:blur(16px)}nav button{transition:background .3s,color .3s}nav button.active strong{animation:numberPop .4s}.track{display:block;overflow:visible;padding:30px 0 65px;scroll-snap-type:none;outline-offset:8px}.track:before,.track:after{content:'';position:absolute;left:50%;top:30px;width:2px;bottom:65px;background:linear-gradient(#6ce6b6,#294840 90%,transparent);transform:translateX(-50%);pointer-events:none}.track:after{background:var(--accent);bottom:auto;height:var(--route-progress,0%);max-height:calc(100% - 95px);box-shadow:0 0 18px #6ce6b666;transition:height .2s}.card{width:50%;padding:0 45px 32px 0;position:relative;opacity:0;transform:translateY(35px);transition:opacity .65s,transform .65s;scroll-margin-top:115px}.card.revealed{opacity:1;transform:none}.card:nth-child(even){margin-left:50%;padding:0 0 32px 45px}.card:before{left:auto;right:0;top:40px;width:45px;height:1px;background:#446a5d}.card:nth-child(even):before{left:0;right:auto}.card:after{left:auto;right:-8px;top:32px;width:16px;height:16px;z-index:2;border:4px solid #173f30;box-shadow:0 0 0 6px #080d13,0 0 24px #6ce6b655;transition:transform .3s,box-shadow .3s}.card:nth-child(even):after{left:-8px;right:auto}.card.current:after{transform:scale(1.4);box-shadow:0 0 0 6px #080d13,0 0 30px #6ce6b6}.card button{height:auto;min-height:255px;position:relative;overflow:hidden;background:linear-gradient(135deg,#14232b,#101820);transition:transform .25s,border-color .25s,box-shadow .25s}.card button:before{content:'';position:absolute;inset:0;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),#6ce6b61a,transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}.card button:hover:before{opacity:1}.card button:hover{transform:translateY(-5px);box-shadow:0 16px 38px #0005}.card.current button{border-color:#6ce6b688}.card h3{font-size:22px;margin:18px 0 22px}.card-top>span:first-child{font:600 18px 'Space Grotesk',sans-serif;color:var(--accent)}.card-top{align-items:center}.card .speaker{margin-bottom:10px}.card-bottom{margin-top:auto}.card .attendance{margin-bottom:0}.timeline-footer{border-top:1px solid var(--line);padding-top:20px}.route-controls{display:flex;align-items:center;gap:12px;margin:16px 0 6px}.route-controls p{font:10px monospace;color:var(--muted);margin:0}.route-controls button{padding:9px 13px;font-size:12px}.route-map{display:flex;gap:8px;margin-left:auto}.route-map button{width:10px;height:10px;padding:0;border-radius:50%;background:#243e34;border:0;transition:background .3s,transform .3s}.route-map button[aria-current=true]{background:var(--accent);transform:scale(1.45);box-shadow:0 0 12px #6ce6b666}.reading-bar{position:fixed;left:0;top:0;height:3px;background:var(--accent);z-index:20;box-shadow:0 0 14px var(--accent);width:0;pointer-events:none}.back-top{position:fixed;bottom:24px;right:24px;z-index:6;background:#13271f;box-shadow:0 8px 20px #0005;opacity:0;pointer-events:none;transform:translateY(12px);transition:.3s}.back-top.visible{opacity:1;pointer-events:auto;transform:none}dialog[open]{animation:dialogIn .25s ease-out}dialog::backdrop{animation:fadeIn .25s}.modal-route{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:20px 0 0}.modal-route span{font:11px monospace;color:var(--muted)}@keyframes arrival{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}@keyframes numberPop{50%{transform:translateY(-5px)}}@keyframes dialogIn{from{opacity:0;transform:translateY(25px) scale(.97)}to{opacity:1;transform:none}}@keyframes fadeIn{from{opacity:0}to{opacity:1}}@keyframes orbit{50%{transform:translate(20px,35px) rotate(30deg)}}
-@media(max-width:800px){.track:before,.track:after{left:14px}.card,.card:nth-child(even){width:100%;margin-left:0;padding:0 0 28px 46px}.card:before,.card:nth-child(even):before{left:14px;right:auto;width:32px}.card:after,.card:nth-child(even):after{left:6px;right:auto}.card h3{font-size:20px}.route-controls{flex-wrap:wrap}.route-map{gap:12px}.intro:after{right:-170px}.card button{min-height:250px}.hint{display:block;font-size:9px}.back-top{right:15px;bottom:15px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.card{opacity:1;transform:none}}
-@media print{.route-controls,.reading-bar,.back-top,.modal-route{display:none!important}.intro:after{display:none}}
-</style><style>.congress-logo{width:105px;max-height:74px;object-fit:contain;background:#fff;border-radius:7px;padding:5px}.editorial-note{font-size:12px;line-height:1.7;color:var(--muted);border-left:2px solid var(--accent);padding:8px 14px;margin:16px 0 22px}@media(max-width:600px){.congress-logo{width:78px}}</style><style>
-header{padding:12px 5vw;background:#101f21}.brand img{width:96px;height:auto;background:white;padding:5px;border-radius:4px}.intro{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;margin:22px 0 0;padding:clamp(24px,4vw,55px);background:linear-gradient(115deg,#123d38,#172b32 64%,#452843);border-radius:16px 16px 0 0}.intro:after{display:none}.intro h1{font-size:clamp(35px,5.4vw,75px);margin:10px 0 22px}.poster{margin:0;padding:clamp(14px,2vw,32px);background:#fff;border-radius:10px;border-bottom:6px solid #b85680;box-shadow:0 15px 40px #0003;transform:rotate(-2deg)}.poster img{display:block;width:100%;height:auto}.explore{display:inline-block;color:#08271d;background:#80ecc0;text-decoration:none;border-radius:6px;padding:11px 15px;font-weight:700}.identity{border-radius:0 0 16px 16px;padding:15px 25px}.avatar{padding:9px}.workspace{padding:30px 0}.workspace .section-heading .eyebrow,.hint,.route-controls p{display:none}.section-heading h2{font-size:32px;margin:0 0 15px}.attendance-notice,.editorial-note{font-size:12px}.route-info{margin:8px 0 18px;color:#b7c7cb;font-size:13px}.route-info summary{cursor:pointer}.route-map button{width:18px;height:18px}.card .card-top{width:100%}.card.current button{background:linear-gradient(125deg,#173c36,#16252b)}@media(max-width:650px){.intro{grid-template-columns:1fr;gap:18px}.poster{grid-row:1;width:min(70%,240px);padding:12px}.brand img{width:72px}.intro h1 br{display:none}.intro h1 em:before{content:' '}.identity{gap:10px}.intro h1{font-size:36px}.route-map{flex-wrap:wrap}}@media print{header{display:none}.intro{background:white;color:black;display:flex}.poster{width:160px;box-shadow:none;transform:none}.explore{display:none}}</style><style id="lavender-theme">
-/* Paleta editorial clara: índigo, violeta y coral. */
-:root {
-  color-scheme: light;
-  --bg: #f5f3fb;
-  --panel: #ffffff;
-  --ink: #252343;
-  --muted: #69677f;
-  --accent: #6550c5;
-  --line: #ded9ee;
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#7029d6"><meta name="description" content="El recorrido de Angel de Jesus Baños Tellez por el Congreso NEXT UTXJ 2026. Fotografías de ponentes, notas y aprendizajes."><title>Mi NEXT 2026 · Angel 230592</title><style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Archivo+Black&display=swap');
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:'DM Sans',sans-serif}body{background:#f1eaff;color:#2c1648}button,a,textarea{font:inherit}button{cursor:pointer}button:disabled{opacity:.3;cursor:default}button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #faabff;outline-offset:4px}
+header{height:85px;padding:12px 4vw;display:flex;align-items:center;justify-content:space-between;gap:15px;background:#fff9;border-bottom:1px solid #d8c9ed}.brand{display:flex;align-items:center;gap:14px;color:#382053;text-decoration:none}.brand img{width:95px;height:48px;object-fit:contain;background:white;border-radius:5px}.brand strong{font-size:18px;letter-spacing:-.5px}.brand small{display:block;font-size:11px;color:#766287;margin-top:3px}.tools{display:flex;gap:8px}.tools button,.subtle{border:1px solid #cfbce7;background:transparent;color:#513270;border-radius:24px;padding:10px 15px;font-size:12px}
+main{max-width:1550px;margin:auto;padding:18px 3vw 12px}.days{display:flex;gap:6px;align-items:center;justify-content:center;margin-bottom:14px}.days button{background:transparent;border:0;border-radius:22px;color:#775c90;padding:9px 16px;font-size:12px}.days button.active{background:#47206f;color:white}
+.stage{--a:#7c24d5;--b:#d4348e;position:relative;isolation:isolate;height:clamp(530px,69vh,840px);border-radius:25px;overflow:hidden;color:white;background:var(--a);box-shadow:0 20px 50px #5e238b22;touch-action:pan-y;transition:background .6s}
+.stage:before,.stage:after{content:'';position:absolute;inset:-35%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 20% 30%,var(--b),transparent 55%),radial-gradient(ellipse at 75% 60%,#ff8a6c88,transparent 45%);animation:aurora 18s ease-in-out infinite alternate;filter:blur(30px)}.stage:after{background:radial-gradient(ellipse at 70% 25%,#ad96ff77,transparent 50%);animation:aurora 24s ease-in-out infinite alternate-reverse}
+.story{height:100%;display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:4vw;padding:38px 6vw 65px;position:relative}.story.enter{animation:enter .5s cubic-bezier(.2,.8,.2,1) both}.story.enter.back{animation-name:enterBack}
+.copy{min-width:0;position:relative;z-index:1}.meta{text-transform:uppercase;font-size:11px;letter-spacing:1.7px;line-height:1.7;color:#fffbd9;margin:0 0 15px}.story h1,.story h2{font-family:'Archivo Black','DM Sans',sans-serif;font-weight:400;letter-spacing:-2.5px;line-height:1.05;margin:12px 0 22px;text-wrap:balance}.story h1{font-size:clamp(54px,6.8vw,112px)}.story h2{font-size:clamp(24px,3vw,49px);letter-spacing:-1.3px;line-height:1.12}.story h2.long{font-size:clamp(23px,2.5vw,39px)}.year{color:#ffc6e5}.speaker{font-size:17px;line-height:1.5;font-weight:600;margin:0 0 8px}.place{font-size:12px;color:#ffffffcc;line-height:1.5}.insight{font-size:14px;line-height:1.7;color:#fff;max-width:570px;margin:20px 0 24px;padding-left:15px;border-left:2px solid #ffc6e5}.primary{background:white;color:#67209f;border:0;border-radius:30px;padding:14px 23px;font-weight:700;font-size:13px;box-shadow:0 8px 20px #42116420;transition:transform .2s}.primary:hover{transform:translateY(-3px)}.identity{font-size:14px;line-height:1.7;color:#fffde9}.cover-numbers{display:flex;gap:25px;margin:24px 0}.cover-numbers strong{font-size:32px;display:block;line-height:1.1}.cover-numbers span{font-size:11px;opacity:.85}.art{height:100%;min-height:0;display:flex;justify-content:center;align-items:center;position:relative}.image-frame{margin:0;max-width:100%;height:100%;max-height:530px;width:100%;display:flex;align-items:center;justify-content:center}.image-frame img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:15px;box-shadow:0 20px 55px #2e074540;background:#fff}.logo-cover{width:100%;background:white;border-radius:18px;padding:24px;transform:rotate(-5deg);box-shadow:0 25px 65px #3c104040}.logo-cover img{width:100%;display:block}.cover-ring{position:absolute;width:125%;aspect-ratio:1;border-radius:50%;border:1px solid #ffffff36;box-shadow:0 0 0 35px #ffffff08,0 0 0 70px #ffffff05;z-index:-1}.portrait-placeholder{height:80%;width:100%;max-height:430px;border:1px solid #ffffff44;border-radius:20px;background:#ffffff14;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:25px}.portrait-placeholder strong{font-family:'Archivo Black';font-size:55px;margin-bottom:20px}.portrait-placeholder p{font-size:14px;line-height:1.6}.portrait-placeholder small{opacity:.75}
+.story-controls{position:absolute;bottom:20px;left:5%;right:5%;display:flex;align-items:center;justify-content:space-between;gap:15px;z-index:3}.story-controls button{background:#ffffff16;border:1px solid #ffffff66;color:white;border-radius:50%;width:42px;height:42px;font-size:20px}.story-controls .arrows{display:flex;gap:8px}.story-controls span{font-size:11px;letter-spacing:1px}.story-controls #play{border-radius:22px;width:auto;font-size:11px;padding:0 16px}.rail{display:flex;gap:5px;padding:18px 0 10px}.rail button{flex:1;min-width:0;height:6px;padding:0;border:0;background:#d5c3e8;border-radius:5px;transition:background .3s,transform .3s}.rail button.seen{background:#ad79d0}.rail button.current{background:#6325a4;transform:scaleY(1.7)}.bottom{display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:11px;color:#7f6694}.bottom button{font-size:11px;padding:7px 13px}.closing{background:#ffffff1a;padding:30px;border:1px solid #ffffff40;border-radius:20px;font-size:19px;line-height:1.7}.closing strong{display:block;margin-bottom:15px;font-size:13px;text-transform:uppercase;letter-spacing:2px}
+dialog{background:#fcf8ff;color:#38204e;border:1px solid #ddc6ee;border-radius:20px;padding:30px;width:min(760px,94vw);max-height:92vh;box-shadow:0 30px 100px #2f144a55}dialog::backdrop{background:#281238b5;backdrop-filter:blur(10px)}dialog[open]{animation:enter .25s ease-out}.close{float:right;border:0;background:#eee1f8;color:#713a94;width:35px;height:35px;border-radius:50%;font-size:22px}dialog h2{font-size:26px;line-height:1.3;margin:16px 0}dialog .meta{color:#9652a7;margin-right:40px}label{display:block;font-size:13px;color:#705481;margin-top:20px}textarea{resize:vertical;width:100%;min-height:100px;padding:14px;border:1px solid #d5bde7;border-radius:10px;margin-top:8px;background:#fff;color:#3b244a;font-size:14px;line-height:1.7}.note-footer{font-size:11px;line-height:1.7;color:#896d98;margin:16px 0}.note-nav{display:flex;justify-content:space-between;gap:10px;margin-top:20px}.note-nav button{border:1px solid #d1b5e3;background:#f1e5f9;border-radius:20px;padding:10px 17px;color:#6c3c8b}.portal{background:#f1e8f8;border-radius:10px;padding:14px;font-size:12px;line-height:1.7}.portal label{margin:0}input{accent-color:#8c3eb9}.directory-list{display:grid;gap:8px}.directory-list button{text-align:left;padding:12px;border:1px solid #dfcbee;background:white;border-radius:9px;color:#543466;font-size:13px}.directory-list small{display:block;color:#9874a6;margin-bottom:5px}#printArea{display:none}
+@keyframes aurora{from{transform:translate(-7%,-5%) rotate(-12deg) scale(1)}to{transform:translate(10%,7%) rotate(15deg) scale(1.1)}}@keyframes enter{from{opacity:0;transform:translateX(35px) scale(.98)}to{opacity:1;transform:none}}@keyframes enterBack{from{opacity:0;transform:translateX(-35px) scale(.98)}to{opacity:1;transform:none}}
+@media(min-width:1500px){.story{padding-left:80px;padding-right:80px}}@media(max-width:800px){header{height:70px;padding:10px 4vw}.brand strong{font-size:14px}.brand small{font-size:10px}.brand img{width:65px;height:38px}.tools button{font-size:10px;padding:8px 10px}.tools button:last-child{display:none}main{padding:12px 3vw}.days{gap:1px;justify-content:space-between}.days button{font-size:10px;padding:8px}.stage{height:calc(100svh - 180px);min-height:570px;max-height:900px;border-radius:20px}.story{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);gap:16px;padding:26px 7vw 80px;align-items:start}.story .art{grid-row:1;max-height:35svh;min-height:150px}.story .copy{grid-row:2;align-self:start}.story h2{font-size:clamp(21px,4.7vw,31px);letter-spacing:-.7px;margin:8px 0 12px}.story h2.long{font-size:clamp(19px,4.2vw,27px)}.meta{font-size:9px;margin:0 0 7px;letter-spacing:1px}.speaker{font-size:13px;margin-bottom:4px}.place{font-size:10px}.insight{display:none}.primary{padding:11px 18px;margin-top:10px;font-size:12px}.image-frame img{max-height:35svh;border-radius:12px}.image-frame{max-height:35svh}.story.cover{grid-template-rows:1fr 1fr}.cover .art{align-self:center;justify-self:center;width:80%;min-height:0}.story h1{font-size:clamp(42px,10vw,64px);margin:5px 0 12px}.cover-numbers{margin:12px 0;gap:25px}.cover-numbers strong{font-size:25px}.identity{font-size:11px}.logo-cover{padding:14px}.story-controls{bottom:17px}.story-controls span{font-size:9px}.portrait-placeholder{min-height:150px;max-height:30svh;flex-direction:row;gap:20px}.portrait-placeholder strong{font-size:35px;margin:0}.portrait-placeholder p{font-size:11px}.portrait-placeholder small{display:none}.bottom{font-size:10px}.bottom span:last-child{display:none}.closing{font-size:14px;padding:20px}.story.finish .art{display:none}.story.finish{display:flex;align-items:center}.story.finish h2{font-size:42px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.stage:before,.stage:after{filter:none}}
+@media print{body{background:white;color:#111}header,main,dialog{display:none!important}#printArea{display:block;padding:20px}#printArea article{break-inside:avoid;border-top:1px solid #ccc;padding:15px 0}#printArea h1{font-size:24pt}#printArea h2{font-size:14pt}#printArea p{white-space:pre-wrap;font-size:11pt;line-height:1.5}}
+</style></head>
+<body>
+<header>
+<a class="brand" href="./" aria-label="Mi NEXT 2026, inicio"><img src="./assets/next-utxj.png" alt="Congreso NEXT UTXJ 2026"><span><strong>Mi NEXT 2026</strong><small>Angel de Jesus · 230592</small></span></a>
+<div class="tools"><button id="export">↓ Descargar notas</button><button id="print">Imprimir / PDF ↗</button></div>
+</header>
+<main>
+<nav id="days" class="days" aria-label="Días de mi recorrido"></nav>
+<div id="stage" class="stage" aria-label="Recorrido horizontal del congreso">
+<div id="slide" style="height:100%"></div>
+<div class="story-controls"><button id="play" aria-pressed="false" title="Avance automático cada diez segundos">▷ Reproducir</button><span id="progressText"></span><div class="arrows"><button id="previous" aria-label="Actividad anterior">←</button><button id="next" aria-label="Actividad siguiente">→</button></div></div>
+</div>
+<nav id="rail" class="rail" aria-label="Progreso del recorrido"></nav>
+<div class="bottom"><button class="subtle" id="directoryButton">Ver las 24 actividades ↗</button><span>Desliza o usa ← → para avanzar</span></div>
+<p id="announcement" role="status" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></p>
+</main>
+<dialog id="notesDialog">
+<button data-close class="close" aria-label="Cerrar notas">×</button><p id="noteMeta" class="meta"></p><h2 id="noteTitle"></h2>
+<label>Lo que aprendí<textarea id="learning"></textarea></label>
+<label>Cómo lo aplicaría<textarea id="application"></textarea></label>
+<label>Mi reflexión<textarea id="reflection"></textarea></label>
+<div class="portal"><label><input type="checkbox" id="attendance"> Asistí a esta actividad · declaración personal</label><p id="portal"></p></div>
+<p id="saveStatus" class="note-footer" role="status"></p>
+<p class="note-footer">Notas de apoyo redactadas a partir de los títulos y temas de las actividades. Puedes ajustarlas a tu experiencia.</p>
+<div class="note-nav"><button id="notePrevious">← Anterior</button><button data-close>Cerrar</button><button id="noteNext">Siguiente →</button></div>
+</dialog>
+<dialog id="goalDialog"><button data-close class="close" aria-label="Cerrar compromiso">×</button><h2>Mi siguiente paso</h2><label>Mi compromiso después del congreso<textarea id="goal" style="min-height:220px"></textarea></label><p class="note-footer">Guardado automático en este navegador.</p><button class="subtle" data-close>Guardar y cerrar</button></dialog>
+<dialog id="directory"><button data-close class="close" aria-label="Cerrar actividades">×</button><h2>Mi recorrido completo</h2><div id="directoryList" class="directory-list"></div></dialog>
+<section id="printArea"></section>
+<script>
+const events = [{"day":0,"key":"0-0","time":"09:00–10:00","title":"De las Palabras a la Inteligencia Artificial: PLN en Español","speaker":"Dr. Víctor Giovanni Morales Trujillo","type":"Conferencia","place":"Virtual","official":"Entrada cerrada / salida sin registro","photo":"https://res.cloudinary.com/ueqhik43/image/upload/v1793044099/Dr_Victor_Giovanni_Morales_Trujillo_vhfoat.jpg","draft":["El procesamiento del lenguaje natural permite analizar y generar texto en español. Su calidad depende del contexto, los datos y la evaluación de los resultados.","Exploraría clasificar comentarios y sugerencias en una aplicación, revisando manualmente los casos ambiguos.","El lenguaje tiene matices; una respuesta coherente no garantiza que sea correcta."]},{"day":0,"key":"0-1","time":"10:00–11:00","title":"Innovación digital con IA responsable e inclusiva: sesgos algorítmicos, transparencia y representación equitativa","speaker":"Dra. Yenny Villuendas-Rey","type":"Conferencia","place":"Virtual","official":"Entrada y salida registradas","photo":"https://res.cloudinary.com/ueqhik43/image/upload/v1793050132/Dra._Yenny_Villuendas-Rey_kmb573.jpg","draft":["Una IA responsable necesita considerar sesgos, transparencia y representación de distintos grupos. La calidad también debe evaluarse por su impacto en las personas.","Revisaría los datos y probaría las recomendaciones de Quantify Core con perfiles diversos, explicando sus límites.","La innovación debe acompañarse de decisiones justas y comprensibles para el usuario."]},{"day":0,"key":"0-2","time":"11:00–12:00","title":"No se acabó el futuro: cómo trabajar con IA, LLMs y agentes sin quedarte atrás","speaker":"Mtra. Erika Vilches González","type":"Conferencia","place":"Virtual","official":"Entrada y salida registradas","photo":"https://res.cloudinary.com/ueqhik43/image/upload/v1793049113/Mtra._Erika_Vilches_Gonza%CC%81lez_ragcjm.jpg","draft":["Los LLM y los agentes pueden apoyar tareas de desarrollo, pero requieren objetivos claros, supervisión y comprobación de resultados.","Usaría agentes para proponer cambios pequeños, revisar diferencias y ejecutar pruebas antes de integrar su código.","Mi criterio como desarrollador sigue siendo necesario para comprender y validar cada solución."]},{"day":0,"key":"0-3","time":"13:00–14:00","title":"Hackeando Mentes: La ingeniería social y su impacto en México","speaker":"MGTI. Ricardo Luis Ignacio Sánchez","type":"Conferencia","place":"Virtual","official":"Entrada cerrada / salida sin registro","photo":"https://res.cloudinary.com/ueqhik43/image/upload/v1795129074/MGTI_Ricardo_Luis_Ignacio_S%C3%A1nchez_kpr6oe.jpg","draft":["La ingeniería social aprovecha la confianza, la urgencia y la suplantación para obtener información o acceso.","Aplicaría verificación de identidad, autenticación multifactor y revisión de enlaces y permisos en mis proyectos.","La seguridad depende tanto de las personas y sus hábitos como del software."]},{"day":0,"key":"0-4","time":"15:00–16:00","title":"IA en entornos de desarrollo reales","speaker":"Ing. Irving Jahir Ramirez Flores","type":"Conferencia","place":"Virtual","official":"Entrada y salida registradas","photo":"https://res.cloudinary.com/ueqhik43/image/upload/v1793045746/Ing._Irving_Jahir_Ramirez_Flores_bhreew.png","draft":["Integrar IA en un entorno real implica considerar datos, costos, privacidad, latencia y mantenimiento, además del modelo.","Crearía una integración mediante una API con manejo de errores, límites de uso y monitoreo.","Una demostración atractiva debe convertirse en un servicio confiable y medible."]},{"day":0,"key":"0-5","time":"16:00–17:00","title":"Multimodal Architecture for Mobile Robot Navigation Combining Natural Language Commands and Learning from Demonstration","speaker":"Mtro. Alexander Agudelo Cardenas","type":"Conferencia","place":"Virtual","official":"Entrada y salida registradas","photo":"https://res.cloudinary.com/ueqhik43/image/upload/v1793049418/Mtro._Alexander_Agudelo_Cardenas_j8uxav.png","draft":["La navegación robótica multimodal combina información de distintas fuentes, como instrucciones en lenguaje natural y demostraciones.","Exploraría un prototipo de hardware y software que traduzca instrucciones limitadas en acciones verificables.","Comprender una instrucción y ejecutarla con seguridad son retos distintos que deben evaluarse por separado."]},{"day":0,"key":"0-6","time":"17:00–18:00","title":"Análisis de datos para la toma de decisiones estratégicas","speaker":"Dra. Lesly Katherin Herrera Riveros","type":"Conferencia","place":"Virtual","official":"Entrada y salida registradas","photo":"https://res.cloudinary.com/ueqhik43/image/upload/v1793049722/Dra_Lesly_Katherin_Herrera_Riveros_tcnvoz.png","draft":["El análisis de datos ayuda a tomar decisiones cuando parte de una pregunta clara y utiliza datos limpios e indicadores pertinentes.","Definiría indicadores de uso de Quantify Core y los visualizaría para identificar patrones sin confundir correlación con causalidad.","Una gráfica aporta valor cuando permite comprender un problema y decidir qué hacer."]},{"day":1,"key":"1-0","time":"09:30","title":"Que nadie robe tu sonrisa","speaker":"Francisco Xavier Callejas Ramírez","type":"Magistral","place":"Cancha techada","official":"Asistencia registrada","photo":"https://res.cloudinary.com/ueqhik43/image/upload/v1791215280/p52_aflwzl.jpg","draft":["La sonrisa puede entenderse como una invitación a cuidar la actitud, la motivación y la forma de responder ante las dificultades.","Buscaría mantener una comunicación respetuosa con mi equipo y dividir los problemas grandes en pasos manejables.","Quiero que la presión académica no me haga perder de vista mis metas ni el trato hacia los demás."]},{"day":1,"key":"1-1","time":"13:00–17:00","title":"Error 500: tic, tac, $$","speaker":"Ing. Noé Aguilar Farias","type":"Taller","place":"Laboratorio 3","official":"Asistencia registrada","photo":"https://res.cloudinary.com/ueqhik43/image/upload/v1795673839/ITIC_Noe_Aguilar_Farias_-_Innovattia_lxupst.png","draft":["Un error 500 indica un fallo interno del servidor. Investigar su causa exige registros, contexto de la petición y seguimiento del impacto.","Añadiría registros estructurados, identificadores de petición y alertas, evitando exponer datos sensibles en los mensajes de error.","Resolver rápido importa, pero comprender la causa y evitar que se repita también."]},{"day":2,"key":"2-0","time":"09:00–09:50","title":"Análisis de la marcha humana basado en inteligencia artificial y ambientes virtuales","speaker":"Dr. Juan Carlos González Islas","type":"Conferencia","place":"Centro Cultural Xicotepec","official":"Asistencia registrada","photo":"https://res.cloudinary.com/ueqhik43/image/upload/v1793057144/Dr._Juan_Carlos_Gonz%C3%A1lez_Islas_1_qaucdr.png","draft":["Analizar la marcha con IA puede apoyarse en datos de movimiento y entornos virtuales. Es necesario evaluar la calidad de las mediciones y el alcance del modelo.","Exploraría cómo visualizar señales de movimiento en un prototipo educativo, con consentimiento y protección de los datos.","Los resultados de un modelo sobre movimiento humano requieren interpretación y validación especializada."]},{"day":2,"key":"2-1","time":"09:50–10:40","title":"Estado actual de la Inteligencia Artificial","speaker":"Dr. Felix Agustín Castro Espinoza","type":"Conferencia","place":"Centro Cultural Xicotepec","official":"Inasistencia / retardo","photo":"https://res.cloudinary.com/ueqhik43/image/upload/v1793057488/Dr._F%C3%A9lix_Agust%C3%ADn_Castro_Espinoza_hswb6k.jpg","draft":["La inteligencia artificial reúne enfoques con capacidades y limitaciones diferentes. Su utilidad depende del problema y de cómo se evalúe.","Compararía una solución convencional con otra basada en IA antes de elegir la arquitectura de un proyecto.","No todos los problemas necesitan IA; elegir bien requiere objetivos y evidencia."]},{"day":2,"key":"2-2","time":"10:40–11:30","title":"Conectar, proteger y evolucionar: seguridad informática en la era de la inteligencia artificial","speaker":"Ing. Sergio Cruz Molina","type":"Conferencia","place":"Centro Cultural Xicotepec","official":"Inasistencia / retardo","photo":"https://res.cloudinary.com/ueqhik43/image/upload/v1793295763/Ing._Sergio_Cruz_Molina_1_kjtwq1.jpg","draft":["La IA introduce nuevas oportunidades y riesgos de seguridad, por lo que debe integrarse con controles de acceso y protección de datos.","Revisaría permisos, validación de entradas, gestión de secretos y monitoreo de las integraciones de IA.","La protección debe planearse desde el diseño y mantenerse durante la operación."]},{"day":2,"key":"2-3","time":"12:00–12:50","title":"Machine Learning: aplicaciones en la salud","speaker":"Dra. Abril Valeria Uriarte Arcia","type":"Conferencia","place":"Centro Cultural Xicotepec","official":"Inasistencia / retardo","photo":"https://res.cloudinary.com/ueqhik43/image/upload/v1793998798/Dra._Abril_Valeria_Uriarte_Arcia_zyd5y4.jpg","draft":["El aprendizaje automático en salud busca reconocer patrones que puedan apoyar tareas específicas. Los datos y la validación son decisivos.","Trabajaría con datos públicos y anonimizados en un ejercicio académico, separando entrenamiento y evaluación.","Un resultado prometedor en un conjunto de datos no equivale a una herramienta clínica validada."]},{"day":2,"key":"2-4","time":"12:50–13:40","title":"La transición hacia el diagnóstico médico aumentado por IA","speaker":"Dr. Antonio Alarcón Paredes","type":"Conferencia","place":"Centro Cultural Xicotepec","official":"Inasistencia / retardo","photo":"https://res.cloudinary.com/ueqhik43/image/upload/v1793421604/Dr._Antonio_Alarc%C3%B3n_Paredes_uejicr.jpg","draft":["El diagnóstico aumentado por IA plantea apoyar al profesional con información adicional y resultados que puedan evaluarse.","Diseñaría interfaces que muestren el origen, la incertidumbre y los límites de una predicción en un prototipo.","La supervisión profesional y la responsabilidad sobre las decisiones son esenciales."]},{"day":2,"key":"2-5","time":"13:40–14:30","title":"Descifrando el sueño: el impacto de la Inteligencia Artificial en la apnea obstructiva","speaker":"Dr. Elías Jesús Ventura Molina","type":"Conferencia","place":"Centro Cultural Xicotepec","official":"Inasistencia / retardo","photo":"https://res.cloudinary.com/ueqhik43/image/upload/v1793996745/Dr._El%C3%ADas_Jes%C3%BAs_Ventura_Molina_xofsjv.jpg","draft":["La IA puede investigar patrones en señales relacionadas con el sueño y la apnea obstructiva, siempre con datos adecuados y validación.","Exploraría un ejercicio de análisis de series temporales con datos públicos, revisando ruido y calidad de las etiquetas.","Detectar un patrón automáticamente no sustituye la evaluación médica."]},{"day":3,"key":"3-0","time":"11:00","title":"De los datos a la predicción: modelos de Machine Learning con Scikit-Learn (I)","speaker":"D.C.C. Jorge Alberto Pacheco Senard · D.C.C. Ariadna Claudia Moreno Román · Dr. Oscar Camacho Nieto","type":"Taller","place":"Laboratorio de cómputo 3 - TI","official":"Inasistencia / retardo","photo":"","draft":["Construir un modelo con Scikit-Learn requiere preparar los datos, separar conjuntos y establecer una referencia para comparar resultados.","Organizaría un pipeline de preprocesamiento y entrenamiento, evitando que información de evaluación se filtre al entrenamiento.","Una evaluación confiable comienza con la forma de preparar y separar los datos."]},{"day":3,"key":"3-1","time":"14:00","title":"De los datos a la predicción: modelos de Machine Learning con Scikit-Learn (II)","speaker":"D.C.C. Jorge Alberto Pacheco Senard · D.C.C. Ariadna Claudia Moreno Román · Dr. Oscar Camacho Nieto","type":"Taller","place":"Laboratorio de cómputo 3 - TI","official":"Inasistencia / retardo","photo":"","draft":["La evaluación de modelos necesita métricas acordes al problema y revisión de errores. La generalización importa más que el rendimiento sobre datos conocidos.","Compararía varios modelos con validación cruzada y documentaría sus parámetros, resultados y limitaciones.","Un modelo más complejo no siempre ofrece la mejor solución."]},{"day":4,"key":"4-0","time":"09:00","title":"EL FRENÓN","speaker":"Atleta Duilio Jared Carrillo González","type":"Magistral","place":"Cancha techada","official":"Asistencia registrada","photo":"https://res.cloudinary.com/ueqhik43/image/upload/v1795285940/Duilio_Carrillo_3_ps1w8l.jpg","draft":["El título «EL FRENÓN» invita a reflexionar sobre los obstáculos, las pausas y la manera de retomar un objetivo. Esta interpretación requiere contrastarse con el contenido de la charla.","Definiría metas pequeñas y una rutina de seguimiento para sostener el avance académico y personal.","Una pausa puede servir para revisar el rumbo y volver a avanzar con mayor claridad."]},{"day":4,"key":"4-1","time":"10:30","title":"¿IA-tu sabes?","speaker":"L.S.C.A. Raúl Eduardo Gonzalez Argote","type":"Magistral","place":"Cancha techada","official":"Inasistencia / retardo","photo":"https://res.cloudinary.com/ueqhik43/image/upload/v1793058318/Lic._Ra%C3%BAl_Eduardo_Gonzalez_Argote_b9sc4b.png","draft":["El título propone cuestionar cuánto comprendemos de la IA y distinguir su uso cotidiano de su funcionamiento y límites.","Explicaría con mis propias palabras qué hace una herramienta de IA antes de integrarla a un proyecto.","Usar una herramienta con frecuencia no significa comprender sus errores o sus riesgos."]},{"day":4,"key":"4-2","time":"11:10","title":"Copilotos en el aula: código, algoritmos y el futuro de la educación con IA","speaker":"Ing. Fernando Alberto Aguilar Cano","type":"Magistral","place":"Cancha techada","official":"Inasistencia / retardo","photo":"https://res.cloudinary.com/ueqhik43/image/upload/v1793135385/Ing.Fernando_Aguilar_zkn5fi.jpg","draft":["Los copilotos pueden apoyar ejercicios de programación y explicación de algoritmos si se utilizan para fortalecer el razonamiento.","Intentaría resolver primero un ejercicio, contrastaría mi solución con la propuesta de IA y comprobaría ambas con casos de prueba.","Quiero que la asistencia automática mejore mi comprensión del código."]},{"day":4,"key":"4-3","time":"12:45–13:30","title":"¿De qué escuela vienes?","speaker":"I.T.I.C. Rodolfo J. Cuevas Cabrera","type":"Magistral","place":"Cancha techada","official":"Inasistencia / retardo","photo":"https://res.cloudinary.com/ueqhik43/image/upload/v1793899512/Ing._Rodolfo_J._Cuevas_Cabrera_djiofs.png","draft":["El título invita a pensar en la formación, la identidad académica y la manera de demostrar lo aprendido. La interpretación debe ajustarse a la charla real.","Fortalecería mi portafolio con proyectos, documentación y evidencia verificable de mis aportaciones.","Mi preparación se refleja en la calidad de mi trabajo y en mi disposición para seguir aprendiendo."]},{"day":4,"key":"4-4","time":"13:30–14:15","title":"Del código al dato: construyendo la tecnología del futuro","speaker":"Ing. Uriel Arturo Leal Romero","type":"Magistral","place":"Cancha techada","official":"Inasistencia / retardo","photo":"https://res.cloudinary.com/ueqhik43/image/upload/v1793994799/ISC_Uriel_Leal_Romero_-_Innovattia_tr9bji.png","draft":["El software y los datos se complementan: el código permite construir servicios y los datos ayudan a evaluar su funcionamiento y orientar mejoras.","Conectaría una API con indicadores de uso y visualizaciones útiles, cuidando la calidad y privacidad de la información.","Construir tecnología implica comprender el recorrido completo de la información."]},{"day":4,"key":"4-5","time":"14:15–15:00","title":"Más allá del producto: personas, procesos e innovación","speaker":"I.T.I.C. Edith Calva Pacheco","type":"Magistral","place":"Cancha techada","official":"Inasistencia / retardo","photo":"https://res.cloudinary.com/ueqhik43/image/upload/v1794860261/ITIC_Edith_Calva_Pacheco_-_Innovattia_kcuxge.png","draft":["Un producto depende de las personas, los procesos de trabajo y la capacidad de aprender de la retroalimentación.","Mejoraría la coordinación del equipo con responsabilidades claras, revisiones frecuentes y prioridades compartidas.","Una solución técnica aporta más valor cuando responde a una necesidad y el equipo puede mantenerla."]},{"day":4,"key":"4-6","time":"15:00–15:45","title":"Ecosistemas digitales","speaker":"M.B.A. Perla Salcedo Sánchez","type":"Magistral","place":"Cancha techada","official":"Asistencia registrada","photo":"https://res.cloudinary.com/ueqhik43/image/upload/v1794860427/MBA_Perla_Salcedo_Sanchez_-_Innovattia_rga9k4.png","draft":["Un ecosistema digital conecta usuarios, plataformas, servicios y datos. Su funcionamiento depende de la interoperabilidad y de reglas claras.","Diseñaría integraciones mediante APIs documentadas, con autenticación y manejo de errores entre servicios.","La experiencia del usuario depende de cómo colaboran todos los componentes del sistema."]}];
+const days = ['Lunes','Martes','Miércoles','Jueves','Viernes'];
+const colors = [['#7029d6','#ed3c9b'],['#9732c1','#ff6b81'],['#4444d3','#bc4ce2'],['#ac287d','#f98853'],['#5b29b1','#ef428f']];
+const fields = ['learning','application','reflection'];
+const storageKey = 'next2026-230592-v2';
+const get = id => document.getElementById(id);
+const defaultGoal = 'Aplicar lo aprendido en mis proyectos de software: integrar IA con criterio, mejorar la seguridad y documentar decisiones y pruebas. Quiero conectar el desarrollo de APIs, el análisis de datos y la integración de hardware con soluciones útiles y verificables.';
+let state = {notes:{},goal:defaultGoal};
+try {
+  const saved = JSON.parse(localStorage.getItem(storageKey));
+  if (saved && saved.notes && typeof saved.notes === 'object') state = {notes:saved.notes,goal:typeof saved.goal === 'string' ? saved.goal : defaultGoal};
+} catch {}
+events.forEach(event => {
+  state.notes[event.key] ??= {};
+  fields.forEach((field,index) => {
+    if (!String(state.notes[event.key][field] || '').trim()) state.notes[event.key][field] = event.draft[index];
+  });
+});
+let position = 0;
+let noteIndex = 0;
+let timer = null;
+const lastPosition = events.length + 1;
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+function save() {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify(state));
+    get('saveStatus').textContent = 'Guardado en este navegador';
+  } catch {
+    get('saveStatus').textContent = 'No se pudo guardar. Descarga tus notas para conservarlas.';
+  }
 }
-body {
-  background-color: var(--bg);
-  background-image: radial-gradient(#a99bc532 .8px, transparent .8px);
-  color: var(--ink);
+function node(tag,className,text) {
+  const element = document.createElement(tag);
+  if (className) element.className = className;
+  if (text !== undefined) element.textContent = text;
+  return element;
 }
-header {
-  background: #ffffffed;
-  border-bottom: 1px solid var(--line);
-  box-shadow: 0 4px 25px #43327508;
+function paint(direction = 1) {
+  const stage = get('stage');
+  const event = events[position - 1];
+  const palette = colors[event?.day || 0];
+  stage.style.setProperty('--a',palette[0]);
+  stage.style.setProperty('--b',palette[1]);
+  const story = node('section','story enter' + (direction < 0 ? ' back' : ''));
+  const copy = node('div','copy');
+  const art = node('div','art');
+  story.append(copy,art);
+  if (position === 0) {
+    story.classList.add('cover');
+    copy.append(node('p','meta','23 — 27 NOVIEMBRE · UTXJ'));
+    const title = node('h1','', 'Mi NEXT.');
+    title.append(document.createElement('br'),node('span','year','Mi 2026.'));
+    copy.append(title,node('p','identity','Angel de Jesus Baños Tellez · 230592'));
+    const stats = node('div','cover-numbers');
+    for (const [number,label] of [['5','días de aprendizaje'],['24','actividades en mi recorrido']]) {
+      const stat = node('div');stat.append(node('strong','',number),node('span','',label));stats.append(stat);
+    }
+    const start = node('button','primary','Comenzar mi recorrido →');
+    start.onclick = () => move(1);
+    copy.append(stats,start);
+    art.append(node('div','cover-ring'));
+    const logo = node('div','logo-cover');
+    const image = node('img');image.src='./assets/next-utxj.png';image.alt='Segundo Congreso Internacional NEXT UTXJ 2026';
+    logo.append(image);art.append(logo);
+  } else if (position === lastPosition) {
+    story.classList.add('finish');
+    copy.append(node('p','meta','LO QUE ME LLEVO'),node('h2','','Las ideas siguen. Mi camino también.'));
+    const edit = node('button','primary','Editar mi compromiso');
+    edit.onclick = () => { stop();get('goal').value=state.goal;get('goalDialog').showModal(); };
+    copy.append(edit);
+    const closing = node('div','closing');
+    closing.append(node('strong','','Mi siguiente paso'),node('p','',state.goal || defaultGoal));
+    art.append(closing);
+    if (innerWidth <= 800) copy.append(closing);
+  } else {
+    copy.append(node('p','meta',days[event.day]+' '+(23+event.day)+' NOV · '+event.time+' · '+event.type));
+    copy.append(node('h2',event.title.length>95?'long':'',event.title),node('p','speaker',event.speaker),node('p','place',event.place));
+    copy.append(node('p','insight',state.notes[event.key].learning));
+    const read = node('button','primary','Mis notas y aprendizajes ↗');
+    read.onclick = () => showNotes(position-1);
+    copy.append(read);
+    if (event.photo) {
+      const figure = node('figure','image-frame');
+      const image = node('img');
+      image.src=event.photo;
+      image.alt='Imagen de '+event.speaker+' publicada en el boleto del Congreso NEXT';
+      image.decoding='async';
+      image.onerror=()=>{figure.replaceWith(portraitFallback(event,'Imagen no disponible en este momento'));};
+      figure.append(image);art.append(figure);
+    } else art.append(portraitFallback(event,'El boleto no incluye foto para este taller'));
+  }
+  get('slide').replaceChildren(story);
+  get('previous').disabled = position === 0;
+  get('next').disabled = position === lastPosition;
+  get('progressText').textContent = position===0?'TU RECORRIDO EMPIEZA AQUÍ':position===lastPosition?'FIN DEL RECORRIDO':String(position).padStart(2,'0')+' / 24 ACTIVIDADES';
+  [...get('rail').children].forEach((button,index)=>{
+    button.classList.toggle('seen',index<position);
+    button.classList.toggle('current',index===position);
+    button.setAttribute('aria-current',String(index===position));
+  });
+  [...get('days').children].forEach((button,index)=>{
+    const active=index===0?position===0:event && event.day===index-1;
+    button.classList.toggle('active',Boolean(active));
+    button.setAttribute('aria-pressed',String(Boolean(active)));
+  });
+  get('announcement').textContent = event ? event.title : position===0?'Portada del recorrido':'Mi compromiso personal';
+  if (position===lastPosition) stop();
 }
-.brand { color: #302653; }
-.brand .year { color: #8556be; }
-.brand small { color: #77718a; }
-.brand img { border: 1px solid #eee8f4; background: white; }
-.tools button { background: #f8f6ff; border-color: #ded7ed; color: #483467; }
-.tools button:hover { background: #ede7fc; border-color: #8b74ce; }
-main { max-width: 1440px; }
-.intro {
-  background: linear-gradient(120deg, #e7ddfc 0%, #e7eafd 52%, #ffe6dc 100%);
-  border: 1px solid #e3d8ee;
-  border-bottom: 0;
+function portraitFallback(event,message) {
+  const fallback=node('div','portrait-placeholder');
+  fallback.append(node('strong','','ML'),node('p','',event.speaker),node('small','',message));
+  return fallback;
 }
-.intro .eyebrow { color: #765597; }
-.intro h1 { color: #33265c; }
-.intro h1 em {
-  color: #7050ba;
-  background: linear-gradient(100deg, #6354bc, #a24b91);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+function move(delta) {
+  const next=Math.max(0,Math.min(lastPosition,position+delta));
+  if(next===position)return;
+  position=next;paint(delta);
 }
-.poster {
-  box-shadow: 0 16px 35px #61508c20;
-  border-bottom-color: #e59486;
+function jump(next) { const direction=next-position;position=next;paint(direction); }
+function stop() {
+  clearInterval(timer);timer=null;
+  get('play').textContent='▷ Reproducir';
+  get('play').setAttribute('aria-pressed','false');
 }
-.explore { background: #6550b9; color: white; box-shadow: 0 7px 18px #6548a72c; }
-.explore:hover { background: #503d9b; transform: translateY(-2px); }
-.identity {
-  background: #fff;
-  border-color: #e3d8ee;
-  box-shadow: 0 12px 28px #5740800a;
+get('play').onclick=()=>{
+  if(timer){stop();return;}
+  if(position===lastPosition)jump(0);
+  get('play').textContent='Ⅱ Pausar';
+  get('play').setAttribute('aria-pressed','true');
+  timer=setInterval(()=>{if(!document.hidden && !document.querySelector('dialog[open]'))move(1);},10000);
+};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});
+['Inicio',...days.map((d,i)=>d.slice(0,3)+' '+(23+i))].forEach((label,index)=>{
+  const button=node('button','',label);
+  button.onclick=()=>{stop();jump(index===0?0:events.findIndex(event=>event.day===index-1)+1);};
+  get('days').append(button);
+});
+for(let index=0;index<=lastPosition;index++){
+  const button=node('button');
+  const label=index===0?'Inicio':index===lastPosition?'Mi compromiso':events[index-1].title;
+  button.title=label;button.setAttribute('aria-label',label);
+  button.onclick=()=>{stop();jump(index);};
+  get('rail').append(button);
 }
-.avatar {
-  background: #f0eaff;
-  border-color: #cabce7;
-  color: #7656ad;
+get('previous').onclick=()=>{stop();move(-1);};
+get('next').onclick=()=>{stop();move(1);};
+document.addEventListener('keydown',event=>{
+  if(document.querySelector('dialog[open]') || /INPUT|TEXTAREA|SELECT/.test(event.target.tagName))return;
+  if(event.key==='ArrowRight' || event.key==='ArrowLeft'){event.preventDefault();stop();move(event.key==='ArrowRight'?1:-1);}
+});
+let touchStart=null;
+get('stage').addEventListener('touchstart',event=>{
+  if(event.target.closest('button'))return;
+  touchStart={x:event.changedTouches[0].clientX,y:event.changedTouches[0].clientY};
+},{passive:true});
+get('stage').addEventListener('touchend',event=>{
+  if(!touchStart)return;
+  const dx=event.changedTouches[0].clientX-touchStart.x,dy=event.changedTouches[0].clientY-touchStart.y;
+  if(Math.abs(dx)>55 && Math.abs(dx)>Math.abs(dy)*1.4){stop();move(dx<0?1:-1);}
+  touchStart=null;
+},{passive:true});
+function showNotes(index) {
+  stop();noteIndex=index;
+  const event=events[index];
+  get('noteTitle').textContent=event.title;
+  get('noteMeta').textContent=days[event.day]+' '+(23+event.day)+' NOV · '+event.time;
+  fields.forEach(field=>get(field).value=state.notes[event.key][field]||'');
+  get('attendance').checked=state.notes[event.key].attendance!=='no';
+  get('portal').textContent='Registro del portal · '+event.official;
+  get('notePrevious').disabled=index===0;
+  get('noteNext').disabled=index===events.length-1;
+  get('notesDialog').showModal();
 }
-.identity .eyebrow { color: #946181; }
-.stats { border-color: #e7e0f0; }
-.stats strong { color: #8860b4; }
-nav {
-  background: #f5f3fbf2;
-  border-color: #ddd6ed;
-  backdrop-filter: blur(16px);
+fields.forEach(field=>get(field).oninput=()=>{
+  state.notes[events[noteIndex].key][field]=get(field).value;save();
+});
+get('attendance').onchange=()=>{state.notes[events[noteIndex].key].attendance=get('attendance').checked?'yes':'no';save();};
+get('notePrevious').onclick=()=>{get('notesDialog').close();jump(noteIndex);showNotes(noteIndex-1);};
+get('noteNext').onclick=()=>{get('notesDialog').close();jump(noteIndex+2);showNotes(noteIndex+1);};
+get('notesDialog').addEventListener('close',()=>paint());
+get('goal').oninput=()=>{state.goal=get('goal').value;save();};
+get('goalDialog').addEventListener('close',()=>paint());
+document.querySelectorAll('[data-close]').forEach(button=>button.onclick=()=>button.closest('dialog').close());
+get('directoryButton').onclick=()=>{stop();get('directory').showModal();};
+events.forEach((event,index)=>{
+  const button=node('button');button.append(node('small','',days[event.day]+' '+(23+event.day)+' · '+event.time),node('span','',event.title));
+  button.onclick=()=>{get('directory').close();jump(index+1);};
+  get('directoryList').append(button);
+});
+function exportText(){
+  let text='# Mi recorrido NEXT 2026\n\nAngel de Jesus Baños Tellez · 230592\n';
+  events.forEach(event=>{
+    const note=state.notes[event.key];
+    text+='\n## '+days[event.day]+' '+(23+event.day)+' · '+event.time+'\n'+event.title+'\n'+event.speaker+'\n';
+    fields.forEach((field,index)=>text+='\n'+['Lo que aprendí','Cómo lo aplicaría','Mi reflexión'][index]+'\n'+note[field]+'\n');
+    text+='\nAsistencia declarada por mí: '+(note.attendance==='no'?'No':'Sí')+'\nPortal: '+event.official+'\n';
+  });
+  return text+'\n## Mi compromiso\n'+state.goal+'\n\nNotas de apoyo redactadas a partir de los títulos y temas de las actividades.';
 }
-nav button { color: #756d86; }
-nav button:hover { color: #6547a7; background: #ece6fa; }
-nav button.active {
-  background: #e9e0fb;
-  color: #6341a3;
-  border-bottom-color: #9a6ec5;
+get('export').onclick=()=>{
+  const url=URL.createObjectURL(new Blob([exportText()],{type:'text/markdown;charset=utf-8'}));
+  const a=node('a');a.href=url;a.download='Mi_NEXT_2026_Angel_230592.md';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+function preparePrint(){
+  const area=get('printArea');area.replaceChildren(node('h1','','Mi recorrido NEXT 2026'),node('p','','Angel de Jesus Baños Tellez · 230592'));
+  events.forEach(event=>{
+    const article=node('article');article.append(node('h2','',event.title),node('p','',days[event.day]+' '+(23+event.day)+' · '+event.time+' · '+event.speaker));
+    fields.forEach((field,index)=>article.append(node('h3','',['Lo que aprendí','Cómo lo aplicaría','Mi reflexión'][index]),node('p','',state.notes[event.key][field])));
+    area.append(article);
+  });
+  area.append(node('h2','','Mi compromiso'),node('p','',state.goal),node('p','','Notas de apoyo redactadas a partir de los títulos y temas de las actividades.'));
 }
-.day-head .eyebrow { color: #a36379; }
-.day-head button, .route-controls > button {
-  background: white;
-  border-color: #dcd2ed;
-  color: #6a4b9d;
-}
-.route-controls > button:hover, .day-head button:hover { background: #eee6fc; }
-.route-controls p, .route-info, .attendance-notice, .editorial-note {
-  color: #736582;
-}
-.route-info summary { color: #78549a; }
-.route-map button {
-  background: #d4c7e8;
-  box-shadow: none;
-}
-.route-map button[aria-current=true] {
-  background: #b170a4;
-  box-shadow: 0 0 0 4px #eddfef;
-}
-.track:before {
-  background: linear-gradient(#d2b5e5, #d9c5ec 60%, #f0c3b8);
-}
-.track:after {
-  background: linear-gradient(#8c6bcc, #bc7aa5, #e5a08c);
-  box-shadow: 0 0 12px #a47ec433;
-}
-.card:before { background: #c7b6db; }
-.card:after {
-  background: #9f7bc6;
-  border-color: #e9dcf4;
-  box-shadow: 0 0 0 6px #f5f3fb;
-}
-.card.current:after {
-  background: #bd799f;
-  border-color: #f5dce8;
-  box-shadow: 0 0 0 6px #f5f3fb, 0 0 0 10px #d6badb55;
-}
-.card button {
-  background: linear-gradient(130deg, #fff, #fcfaff);
-  border: 1px solid #e0d8ed;
-  box-shadow: 0 8px 24px #4c34650a;
-}
-.card:nth-child(even) button { background: linear-gradient(130deg, #fff, #fff9f5); }
-.card.current button {
-  background: linear-gradient(130deg, #fff, #f2ecff);
-  border-color: #b296d6;
-  box-shadow: 0 12px 30px #7854a315;
-}
-.card button:hover { border-color: #b296d6; box-shadow: 0 18px 35px #6f468c20; }
-.card button:before {
-  background: radial-gradient(circle at var(--mx,50%) var(--my,50%), #c7b5f127, transparent 65%);
-}
-.card h3 { color: #352b4e; }
-.card-top > span:first-child { color: #98724f; }
-.card .tag {
-  color: #7b5a9c;
-  padding: 5px 8px;
-  background: #eee7f9;
-  border-radius: 5px;
-}
-.card .speaker { color: #7c7187; }
-.card-bottom { border-color: #eee5f1; color: #89689f; }
-.card .attendance { color: #8a688b; }
-.timeline-footer { color: #8c7b96; border-color: #dfd5e7; }
-.commit { border-color: #dfd5e7; }
-.commit .eyebrow { color: #aa7183; }
-.commit h2 { color: #58406e; }
-textarea {
-  color: #3e334e;
-  background: #fff;
-  border-color: #ded1e8;
-  box-shadow: inset 0 2px 5px #64437203;
-}
-textarea::placeholder { color: #9c8ca6; }
-textarea:focus { border-color: #a085c7; }
-dialog {
-  color: #3c2b4f;
-  background: #fffcff;
-  border-color: #d9c6e9;
-  box-shadow: 0 30px 100px #39244440;
-}
-dialog::backdrop { background: #34223f72; backdrop-filter: blur(7px); }
-dialog h2 { color: #65427f; }
-dialog .eyebrow { color: #aa7889; }
-dialog #modalspeaker { color: #8b7898; }
-.attendance-detail { background: #f7f0fb; border-color: #e8dcef; }
-.attendance-detail input { accent-color: #9564b3; }
-.attendance-detail p, label { color: #82708f; }
-.saved { color: #9a6b99; }
-#done { background: #8e62ac; color: #fff; }
-#done:hover { background: #754a95; }
-.modal-route button { background: #f7f0fb; color: #8b64a2; border-color: #e2d4e9; }
-button:disabled { opacity: .4; cursor: default; }
-.reading-bar { background: #b484bb; box-shadow: 0 0 12px #bd8ec766; }
-.back-top { background: #fff; color: #9064a3; border-color: #dcc9e7; box-shadow: 0 8px 25px #76518c20; }
-footer { color: #95809f; border-color: #e5d9eb; }
-footer a { color: #a17bac; }
-footer b { color: #cc9baf; }
-@media print {
-  body, .intro, .identity, .commit, textarea { background: white; color: #222; box-shadow: none; }
-  .intro h1 em { -webkit-text-fill-color: #44314f; }
-}
-</style><style id="vivid-motion-theme">
-:root {
-  --bg: #f4efff;
-  --panel: #ffffff;
-  --ink: #2e2052;
-  --muted: #67577d;
-  --accent: #7438d6;
-  --line: #d7c9ef;
-}
-body {
-  position: relative;
-  isolation: isolate;
-  background-color: #f4efff;
-  background-image: radial-gradient(#9b72d129 .8px, transparent .8px);
-}
-.animated-background {
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  overflow: hidden;
-  pointer-events: none;
-  background: linear-gradient(125deg, #f4efff85, #fff1f685, #edf2ff85);
-}
-.animated-background span {
-  position: absolute;
-  width: min(65vw, 850px);
-  aspect-ratio: 1;
-  border-radius: 50%;
-  filter: blur(70px);
-  opacity: .22;
-  will-change: transform;
-}
-.animated-background span:nth-child(1) {
-  left: -20%;
-  top: -20%;
-  background: radial-gradient(circle, #9746ff, #bfa0ff00 70%);
-  animation: violet-drift 22s ease-in-out infinite alternate;
-}
-.animated-background span:nth-child(2) {
-  right: -20%;
-  top: 15%;
-  background: radial-gradient(circle, #ff508b, #ff508b00 70%);
-  animation: coral-drift 26s ease-in-out infinite alternate;
-}
-.animated-background span:nth-child(3) {
-  left: 10%;
-  bottom: -40%;
-  background: radial-gradient(circle, #4270ff, #4270ff00 70%);
-  animation: blue-drift 30s ease-in-out infinite alternate;
-}
-header { background: #ffffffed; border-bottom-color: #d8c6ef; }
-.brand .year { color: #8a36cd; }
-.intro {
-  position: relative;
-  background: linear-gradient(120deg, #dac4ff 0%, #d1dbff 50%, #ffc4d3 100%);
-  border-color: #ccb1f0;
-  box-shadow: 0 15px 50px #783cb312;
-}
-.intro .eyebrow { color: #673396; }
-.intro h1 { color: #3a1e6c; }
-.intro h1 em {
-  background: linear-gradient(105deg, #7120d3 5%, #af22ad 62%, #d8366c);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-.poster { border-bottom-color: #ee5c87; box-shadow: 0 16px 40px #643d9a25; }
-.explore { background: #7931d0; color: white; box-shadow: 0 8px 22px #7931d036; }
-.explore:hover { background: #9c2ed0; }
-.identity { border-color: #d4beef; background: #ffffffed; }
-.avatar { color: #7432c4; border-color: #b58ae2; background: #ede1ff; }
-.identity .eyebrow { color: #b52e76; }
-.stats strong { color: #9231c5; }
-.tools button { color: #623099; border-color: #d7bbed; background: #f7f0ff; }
-.tools button:hover { border-color: #9e56d6; color: #7a27b7; background: #f0deff; }
-nav { background: #f4effff2; border-color: #d0b5ed; }
-nav button.active { color: #7426bb; background: #e8d0ff; border-bottom-color: #a438d0; }
-nav button:hover { color: #7f29c8; background: #ecddff; }
-.day-head .eyebrow { color: #b73677; }
-.route-map button { background: #c9a3e8; }
-.route-map button[aria-current=true] { background: #db429b; box-shadow: 0 0 0 4px #f8d5ef; }
-.route-info summary { color: #753a9d; }
-.route-controls > button, .day-head button { color: #7234a1; border-color: #cfa9e7; }
-.track:before { background: linear-gradient(#c896ec, #dab5ef 55%, #f4a1ba); }
-.track:after { background: linear-gradient(#8739d4, #ca3eb0, #f0628d); box-shadow: 0 0 15px #c548bf40; }
-.card:before { background: #bd87dd; }
-.card:after { background: #a144ce; border-color: #ead3f7; box-shadow: 0 0 0 6px #f4efff; }
-.card.current:after { background: #e0489e; border-color: #f7cde6; box-shadow: 0 0 0 6px #f4efff, 0 0 0 10px #e891cf55; }
-.card button { background: linear-gradient(135deg, #fff, #fbf6ff); border-color: #dac4ed; box-shadow: 0 10px 30px #75409c0d; }
-.card:nth-child(even) button { background: linear-gradient(135deg, #fff, #fff4f8); }
-.card.current button { background: linear-gradient(130deg, #fff, #f1e2ff); border-color: #ab65d4; box-shadow: 0 12px 35px #993fb024; }
-.card button:hover { border-color: #b243bd; box-shadow: 0 18px 38px #9e45af28; }
-.card button:before { background: radial-gradient(circle at var(--mx,50%) var(--my,50%), #d56aff26, transparent 65%); }
-.card h3 { color: #47225e; }
-.card-top > span:first-child { color: #a43176; }
-.card .tag { color: #872aac; background: #f0dffd; }
-.card-bottom { color: #8d3e9c; }
-.card .attendance { color: #7f477f; }
-.commit .eyebrow { color: #bd3c81; }
-.commit h2 { color: #6c2f88; }
-#done { background: #8e36c7; }
-#done:hover { background: #a72dba; }
-.saved { color: #8a438e; }
-.reading-bar { background: linear-gradient(90deg, #8739db, #ed4b95); box-shadow: 0 0 16px #bc45cf66; }
-.back-top { color: #8434ab; border-color: #d1a4e6; }
-footer a { color: #8b419f; }
-@keyframes violet-drift {
-  from { transform: translate3d(0, 0, 0) scale(1); }
-  to { transform: translate3d(45vw, 30vh, 0) scale(1.2); }
-}
-@keyframes coral-drift {
-  from { transform: translate3d(0, 0, 0) scale(1.15); }
-  to { transform: translate3d(-45vw, 20vh, 0) scale(.9); }
-}
-@keyframes blue-drift {
-  from { transform: translate3d(0, 0, 0) scale(1); }
-  to { transform: translate3d(25vw, -55vh, 0) scale(1.3); }
-}
-@media(max-width:650px) {
-  .animated-background span { width: 110vw; filter: blur(45px); opacity: .2; }
-}
-@media(prefers-reduced-motion:reduce) {
-  .animated-background span { animation: none; will-change: auto; }
-}
-@media print {
-  .animated-background { display: none; }
-  body, .intro, .identity { background: white; box-shadow: none; }
-  .intro h1, .intro h1 em { color: #402455; -webkit-text-fill-color: #402455; }
-}
-</style></head><body><div class="animated-background" aria-hidden="true"><span></span><span></span><span></span></div>
-<header><a class="brand" href="#"><img src="./assets/next-utxj.png" alt="Segundo Congreso Internacional NEXT UTXJ 2026" width="4387" height="2060"><span>NEXT<span class="year">2026</span><small>BITÁCORA PERSONAL / UTXJ</small></span></a><div class="tools"><button id="export">↓ Descargar notas</button><button id="print">Imprimir / PDF ↗</button></div></header>
-<main><section class="intro"><div><p class="eyebrow">XICOTEPEC · 23 AL 27 DE NOVIEMBRE DE 2026</p><h1>Bitácora del<br><em>Congreso NEXT</em></h1><a class="explore" href="#days">Explorar la línea del tiempo ↓</a></div><figure class="poster"><img src="./assets/next-utxj.png" alt="Segundo Congreso Internacional NEXT UTXJ 2026" width="4387" height="2060"></figure></section>
-<section class="identity"><div class="avatar">AB<span>230592</span></div><div><p class="eyebrow">MI BITÁCORA</p><h2>Angel de Jesus Baños Tellez</h2><p>Ingeniería en Gestión y Desarrollo de Software</p></div><div class="stats"><strong id="total">00</strong><span>ACTIVIDADES CON NOTAS</span></div></section>
-<section class="workspace"><div class="section-heading"><div><p class="eyebrow">01 / EL RECORRIDO</p><h2>Línea del tiempo</h2></div><span class="hint">Selecciona un día y abre una actividad ↗</span></div><nav id="days" aria-label="Días del congreso"></nav><div class="day-head"><div><span id="mode" class="eyebrow"></span><h3 id="daytitle"></h3></div><div><button id="prev" aria-label="Actividad anterior">←</button><button id="next" aria-label="Actividad siguiente">→</button></div></div><div id="track" class="track" tabindex="0" aria-label="Línea del tiempo de actividades"></div><div class="timeline-footer"><span id="count"></span><span>DESLIZA PARA EXPLORAR →</span></div></section>
-<section class="commit"><div><p class="eyebrow">02 / MI SIGUIENTE PASO</p><h2>Del aprendizaje<br>a la acción.</h2><p>¿Qué quieres poner en práctica después del congreso?</p></div><label>Mi compromiso personal<textarea id="goal" placeholder="Escribe una meta concreta y cómo la llevarás a cabo…"></textarea><small id="saveState" role="status">Guardado automático en este navegador</small></label></section>
-<section id="printnotes"></section><footer><span>NEXT 2026 <b>↗</b> BITÁCORA DE APRENDIZAJE</span><span>Angel de Jesus Baños Tellez · 230592</span><a href="https://monx030.github.io/4C-Aplicaciones-WEBB/CongresoNEXT26/" target="_blank" rel="noopener">Programa y referencia visual ↗</a></footer></main>
-<dialog id="editor"><form method="dialog"><button class="close" aria-label="Cerrar">×</button></form><p id="modalmeta" class="eyebrow"></p><h2 id="modaltitle"></h2><p id="modalspeaker"></p><label>Lo que aprendí<textarea id="learning" placeholder="Ideas principales, conceptos o herramientas que descubriste…"></textarea></label><label>Cómo lo aplicaría<textarea id="application" placeholder="Una aplicación en tus proyectos o en tu formación…"></textarea></label><label>Mi reflexión<textarea id="reflection" placeholder="Qué te llamó la atención o qué pregunta te dejó…"></textarea></label><p class="saved">● Tus notas se guardan automáticamente en este navegador.</p><button id="done">Guardar y cerrar ↗</button></dialog><script>const days=['Lunes','Martes','Miércoles','Jueves','Viernes'];
-// Programa transcrito de la referencia del Congreso NEXT UTXJ 2026.
-const data=[
-[
-['09:00–10:00','De las Palabras a la Inteligencia Artificial: PLN en Español','Dr. Víctor Giovanni Morales Trujillo'],
-['10:00–11:00','Innovación digital con IA responsable e inclusiva: sesgos algorítmicos, transparencia y representación equitativa','Dra. Yenny Villuendas-Rey'],
-['11:00–12:00','No se acabó el futuro: cómo trabajar con IA, LLMs y agentes sin quedarte atrás','Mtra. Erika Vilches González'],
-['13:00–14:00','Hackeando Mentes: La ingeniería social y su impacto en México','MGTI. Ricardo Luis Ignacio Sánchez'],
-['14:00–15:00','Ask Me Anything: Pregunta lo que quieras a un Ex-Googler y emprendedor en IA Responsable','Dr. Héctor Pérez-Urbina'],
-['15:00–16:00','IA en entornos de desarrollo reales','Ing. Irving Jahir Ramirez Flores'],
-['16:00–17:00','Multimodal Architecture for Mobile Robot Navigation Combining Natural Language Commands and Learning from Demonstration','Mtro. Alexander Agudelo Cardenas'],
-['17:00–18:00','Análisis de datos para la toma de decisiones estratégicas','Dra. Lesly Katherin Herrera Riveros']],
-[
-['09:00–10:00','Que nadie robe tu sonrisa','Paco de las empanadas','Magistral','Cancha techada'],
-['09:00–13:00','Construcción de aplicaciones Web modernas con Django y MySQL','Dr. Franco Rojas López','Taller','Laboratorio 1'],
-['09:00–12:00','Uso de GitHub para control de versiones y manejo de código','I.T.I.C. Luis Alberto Flores Velázquez','Taller','Laboratorio 2'],
-['09:00–12:00','Máster class de robótica con IA','Dr. Omar Arturo Dominguez Ramírez','Taller','Laboratorio de cómputo 3 - TI'],
-['09:00–12:00','Fundamentos de DFMA para la innovación','Dr. Eduardo Alvarado Santos','Taller','Laboratorio 4'],
-['09:00–12:00','Inkscape: diseño gráfico vectorial','M.T.I. Ricardo Luna Santos','Taller','Laboratorio 6'],
-['12:00–15:00','Anatomía de una idea: un recorrido por el proceso creativo de la ilustración','Lic. Fernanda Flores Negrete','Taller','Laboratorio 6'],
-['13:00–17:00','Programar es lo fácil, lo difícil es entender qué quiere el cliente','Ing. Daniel Abinadab Arista Romero','Taller','Laboratorio de idiomas'],
-['13:00–17:00','Evitando el desvelo: armando tu infraestructura segura y disponible','Ing. Iván Ernesto López Flores','Taller','Laboratorio 1'],
-['13:00–17:00','Error 500: tic, tac, $$','Ing. Noé Aguilar Farias','Taller','Laboratorio 3'],
-['13:00–17:00','De Junior a Arquitecto de Software','Ing. Luis Alejandro Gómez Santillán','Taller','Laboratorio 4']],
-[
-['09:00–09:50','Análisis de la marcha humana basado en inteligencia artificial y ambientes virtuales','Dr. Juan Carlos González Islas'],
-['09:50–10:40','Estado actual de la Inteligencia Artificial','Dr. Felix Agustín Castro Espinoza'],
-['10:40–11:30','Conectar, proteger y evolucionar: seguridad informática en la era de la inteligencia artificial','Ing. Sergio Cruz Molina'],
-['12:00–12:50','Machine Learning: aplicaciones en la salud','Dra. Abril Valeria Uriarte Arcia'],
-['12:50–13:40','La transición hacia el diagnóstico médico aumentado por IA','Dr. Antonio Alarcón Paredes'],
-['13:40–14:30','Descifrando el sueño: el impacto de la Inteligencia Artificial en la apnea obstructiva','Dr. Elías Jesús Ventura Molina']],
-[
-['07:00–11:00','Conociendo BigQuery y SQL en la nube','Ing. Ángel Iván Pérez Morales','Taller','Laboratorio 3'],
-['08:00–10:00','Ingeniería de Prompts y LLMs con Python (I)','M.C.I.C. Alan Carlos Curiel Consuelos · M.C.C. Antonello Garibaldi Rodríguez · D.C.C. Emmanuel Alejandro Ruiz Fonseca','Taller','Laboratorio 1'],
-['08:00–10:00','De los datos a la predicción: modelos de Machine Learning con Scikit-Learn (I)','D.C.C. Gerardo Acevedo Sánchez · D.C.C. Rodolfo Salgado Rivera · Dr. Cornelio Yáñez Márquez (CIC-IPN)','Taller','Laboratorio 2'],
-['09:00','Construyendo tu ventaja desde cero','Adolfo Lazzari','Magistral','Cancha techada'],
-['11:00–13:00','Ingeniería de Prompts y LLMs con Python (II)','M.C.I.C. Alan Carlos Curiel Consuelos · M.C.C. Antonello Garibaldi Rodríguez · D.C.C. Emmanuel Alejandro Ruiz Fonseca','Taller','Laboratorio 1'],
-['11:00–13:00','De los datos a la predicción: modelos de Machine Learning con Scikit-Learn (II)','D.C.C. Gerardo Acevedo Sánchez · D.C.C. Rodolfo Salgado Rivera · Dr. Cornelio Yáñez Márquez (CIC-IPN)','Taller','Laboratorio 2'],
-['13:00–17:00','Pensamiento computacional práctico: decisiones, bucles y modularidad','M.T.I. Cupertino Luna Trejo','Taller','Laboratorio 2'],
-['13:00–16:00','Del concepto al prototipo: diseño UI/UX ágil con inteligencia artificial','Ing. Arantxa Pérez Castillo','Taller','Laboratorio 6'],
-['14:00–18:00','Houston, tenemos un bug: pruebas automatizadas y observabilidad en una app real (caso OrbitaKids)','Ing. René Jesús Nochebuena Guerrero','Taller','Laboratorio 1']],
-[
-['09:00–10:30','Si todo está saliendo bien, algo estás haciendo mal','Rafa Carbajal'],
-['09:00','6.ª Demostración de Proyectos Integradores 2026','Área de Tecnologías de la Información','Demostración'],
-['10:30–11:00','Conferencia magistral del atleta Duilio Jared Carrillo González','Atleta Duilio Jared Carrillo González'],
-['11:00–11:30','¿IA-tu sabes?','L.S.C.A. Raúl Eduardo Gonzalez Argote'],
-['11:30–12:00','Copilotos en el aula: código, algoritmos y el futuro de la educación con IA','Ing. Fernando Alberto Aguilar Cano'],
-['12:45–13:30','¿De qué escuela vienes?','I.T.I.C. Rodolfo J. Cuevas Cabrera'],
-['13:30–14:15','Del código al dato: construyendo la tecnología del futuro','Ing. Uriel Arturo Leal Romero'],
-['14:15–15:00','Más allá del producto: personas, procesos e innovación','I.T.I.C. Edith Calva Pacheco'],
-['15:00–15:45','Ecosistemas digitales','M.B.A. Perla Salcedo Sánchez'],
-['15:45','Clausura del congreso','Comité organizador','Clausura']]];
-// Itinerario del boleto; los estados del portal se conservan sin modificarlos.
-const picks=[[0,1,2,3,5,6,7],[0,9],[0,1,2,3,4,5],[2,5],[2,3,4,5,6,7,8]];
-const official=[['Entrada cerrada / salida sin registro','Entrada y salida registradas','Entrada y salida registradas','Entrada cerrada / salida sin registro','Entrada y salida registradas','Entrada y salida registradas','Entrada y salida registradas'],['Asistencia registrada','Asistencia registrada'],['Asistencia registrada','Inasistencia / retardo','Inasistencia / retardo','Inasistencia / retardo','Inasistencia / retardo','Inasistencia / retardo'],['Inasistencia / retardo','Inasistencia / retardo'],['Asistencia registrada','Inasistencia / retardo','Inasistencia / retardo','Inasistencia / retardo','Inasistencia / retardo','Inasistencia / retardo','Asistencia registrada']];
-picks.forEach((p,d)=>data[d]=p.map(i=>data[d][i]));
-data[1][0][0]='09:30';data[1][0][2]='Francisco Xavier Callejas Ramírez';
-data[3][0][0]='11:00';data[3][1][0]='14:00';data[3].forEach(e=>{e[2]='D.C.C. Jorge Alberto Pacheco Senard · D.C.C. Ariadna Claudia Moreno Román · Dr. Oscar Camacho Nieto';e[4]='Laboratorio de cómputo 3 - TI'});
-data[4][0][0]='09:00';data[4][0][1]='EL FRENÓN';data[4][1][0]='10:30';data[4][2][0]='11:10';
-const $=id=>document.getElementById(id), key='next2026-230592-v2';let state={notes:{},goal:''};try{const v=JSON.parse(localStorage.getItem(key));if(v&&typeof v.notes==='object'&&v.notes)state={notes:v.notes,goal:typeof v.goal==='string'?v.goal:''}}catch{}
-let day=0,selected=null;const fields=['learning','application','reflection'];
-function save(){try{localStorage.setItem(key,JSON.stringify(state));$('saveState').textContent='✓ Guardado en este navegador'}catch{$('saveState').textContent='No se pudo guardar. Descarga tus notas para conservarlas.'}update()}
-function has(k){return fields.some(f=>String(state.notes[k]?.[f]||'').trim())}function update(){$('total').textContent=String(Object.keys(state.notes).filter(has).length).padStart(2,'0');document.querySelectorAll('[data-note]').forEach(el=>el.textContent=has(el.dataset.note)?'CON NOTAS ✓':'ESCRIBIR NOTAS ↗')}
-function render(){ $('days').replaceChildren();days.forEach((d,i)=>{const b=document.createElement('button');b.innerHTML='<strong>'+(23+i)+'</strong><span>'+d.toUpperCase()+'<br>NOVIEMBRE</span>';b.className=i===day?'active':'';b.setAttribute('aria-pressed',i===day);b.onclick=()=>{day=i;render()};$('days').append(b)});$('daytitle').textContent=days[day]+', '+(23+day)+' de noviembre';$('mode').textContent=day===0?'CONFERENCIAS VIRTUALES':day===2?'CONFERENCIAS · CENTRO CULTURAL XICOTEPEC':'ENCUENTROS Y ACTIVIDADES PRESENCIALES';$('track').replaceChildren();data[day].forEach((e,i)=>{const a=document.createElement('article');a.className='card';const b=document.createElement('button');const top=document.createElement('div');top.className='card-top';top.innerHTML='<span>'+e[0]+'</span><span class="tag">'+(e[3]||(day===4?'Magistral':'Conferencia')).toUpperCase()+'</span>';const h=document.createElement('h3');h.textContent=e[1];const s=document.createElement('div');s.className='speaker';s.textContent=e[2];const bottom=document.createElement('div');bottom.className='card-bottom';const num=document.createElement('span');num.textContent=String(i+1).padStart(2,'0')+' / '+String(data[day].length).padStart(2,'0');const status=document.createElement('span');status.dataset.note=day+'-'+i;bottom.append(num,status);b.append(top,h,s,bottom);b.onclick=()=>open(i);a.append(b);$('track').append(a)});$('count').textContent=data[day].length+' ACTIVIDADES · '+(day===0?'VIRTUAL':'PRESENCIAL');$('track').scrollLeft=0;update()}
-function open(i){selected=day+'-'+i;const e=data[day][i];$('modalmeta').textContent=days[day]+' '+(23+day)+' NOV · '+e[0];$('modaltitle').textContent=e[1];$('modalspeaker').textContent=e[2]+' · '+(e[4]||(day===0?'Virtual':day===2?'Centro Cultural Xicotepec':'Cancha techada'));fields.forEach(f=>$(f).value=state.notes[selected]?.[f]||'');$('editor').showModal()}
-fields.forEach(f=>$(f).addEventListener('input',()=>{state.notes[selected]??={};state.notes[selected][f]=$(f).value;save()}));$('done').onclick=()=>$('editor').close();$('goal').value=state.goal;$('goal').oninput=()=>{state.goal=$('goal').value;save()};$('prev').onclick=()=>$('track').scrollBy({left:-352,behavior:'smooth'});$('next').onclick=()=>$('track').scrollBy({left:352,behavior:'smooth'});$('track').addEventListener('keydown',e=>{if(e.target!==$('track'))return;if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();$('track').scrollBy({left:e.key==='ArrowRight'?352:-352,behavior:'smooth'})}});
-function notesText(){let t='# Bitácora NEXT UTXJ 2026\n\nAngel de Jesus Baños Tellez · Matrícula 230592\nIngeniería en Gestión y Desarrollo de Software\n';data.forEach((list,d)=>{t+='\n## '+days[d]+' '+(23+d)+' de noviembre\n';list.forEach((e,i)=>{const n=state.notes[d+'-'+i]||{};t+='\n### '+e[0]+' · '+e[1]+'\n'+e[2]+'\n\nLo que aprendí: '+(n.learning||'Pendiente de escribir')+'\n\nCómo lo aplicaría: '+(n.application||'Pendiente de escribir')+'\n\nMi reflexión: '+(n.reflection||'Pendiente de escribir')+'\n'})});return t+'\n## Mi compromiso\n'+(state.goal||'Pendiente de escribir')}
-$('export').onclick=()=>{const a=document.createElement('a'),url=URL.createObjectURL(new Blob([notesText()],{type:'text/markdown;charset=utf-8'}));a.href=url;a.download='Bitacora_NEXT_2026_Angel_230592.md';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
-function preparePrint(){$('printnotes').replaceChildren();data.forEach((list,d)=>{const h=document.createElement('h2');h.textContent=days[d]+' '+(23+d)+' de noviembre';$('printnotes').append(h);list.forEach((e,i)=>{const a=document.createElement('article'),title=document.createElement('h3');title.textContent=e[0]+' · '+e[1];a.append(title);const speaker=document.createElement('p');speaker.textContent=e[2];a.append(speaker);fields.forEach((f,j)=>{const p=document.createElement('p');p.textContent=['Lo que aprendí: ','Cómo lo aplicaría: ','Mi reflexión: '][j]+(state.notes[d+'-'+i]?.[f]||'Pendiente de escribir');a.append(p)});$('printnotes').append(a)})})}window.addEventListener('beforeprint',preparePrint);$('print').onclick=()=>{preparePrint();window.print()};render();
-</script><script>// Declaración personal del titular; no registra ni modifica asistencias oficiales.
-const originalRender=render,originalOpen=open,originalNotes=notesText,originalPrint=preparePrint;
-function personal(k){return state.notes[k]?.attendance!=='no'}
-function decorate(){document.querySelectorAll('.card').forEach((card,i)=>{const e=document.createElement('p');e.className='attendance';e.textContent=personal(day+'-'+i)?'✓ Asistencia declarada por mí':'Sin asistencia declarada';card.querySelector('button').append(e)});}
-render=function(){originalRender();decorate()};
-const statusBox=document.createElement('div');statusBox.className='attendance-detail';
-const declaration=document.createElement('label');const checkbox=document.createElement('input');checkbox.type='checkbox';checkbox.id='attendance';declaration.append(checkbox,document.createTextNode(' Asistí a esta actividad (declaración personal)'));
-const portal=document.createElement('p');statusBox.append(declaration,portal);document.getElementById('modalspeaker').after(statusBox);
-open=function(i){originalOpen(i);checkbox.checked=personal(selected);portal.textContent='Registro del portal: '+official[day][i]+'.';};
-checkbox.onchange=()=>{state.notes[selected]??={};state.notes[selected].attendance=checkbox.checked?'yes':'no';save();document.querySelectorAll('.attendance').forEach(e=>e.remove());decorate()};
-notesText=function(){return originalNotes()+'\n\n## Asistencias\nDeclaración personal del titular; no sustituye el registro oficial.\n'+data.map((list,d)=>list.map((e,i)=>e[1]+': '+(personal(d+'-'+i)?'Asistencia declarada por mí':'Sin asistencia declarada')+' | Portal: '+official[d][i]).join('\n')).join('\n')};
-preparePrint=function(){originalPrint();let index=0;const articles=document.querySelectorAll('#printnotes article');data.forEach((list,d)=>list.forEach((e,i)=>{const p=document.createElement('p');p.textContent=(personal(d+'-'+i)?'Asistencia declarada por mí':'Sin asistencia declarada')+' · Registro del portal: '+official[d][i];articles[index++].append(p)}))};
-window.addEventListener('beforeprint',preparePrint);document.getElementById('print').onclick=()=>{preparePrint();window.print()};
-const notice=document.createElement('p');notice.className='attendance-notice';notice.textContent='24 actividades de tu itinerario · Asistencia declarada por ti. El estado del portal se conserva en el detalle. Hay un registro adicional «Pendiente», fechado en 2016, que requiere revisión y no se integra a esta cronología de 2026.';document.querySelector('.workspace nav').before(notice);render();
-</script><script>const motionReduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const readingBar=document.createElement('div');readingBar.className='reading-bar';document.body.append(readingBar);
-const backTop=document.createElement('button');backTop.className='back-top';backTop.textContent='↑ Volver al inicio';backTop.onclick=()=>window.scrollTo({top:0,behavior:motionReduced?'instant':'smooth'});document.body.append(backTop);
-const controls=document.createElement('div');controls.className='route-controls';const startRoute=document.createElement('button');startRoute.textContent='↓ Iniciar recorrido';const routeHint=document.createElement('p');routeHint.textContent='SIGUE LOS PUNTOS · ABRE CADA MOMENTO';const routeMap=document.createElement('div');routeMap.className='route-map';routeMap.setAttribute('aria-label','Saltar a una actividad');controls.append(startRoute,routeHint,routeMap);$('track').before(controls);
-document.querySelector('.hint').textContent='Una ruta de ideas, experiencias y aprendizaje';document.querySelector('.timeline-footer span:last-child').textContent='SIGUE LA LÍNEA · DESCUBRE CADA MOMENTO ↓';
-let currentCard=0;let revealObserver;
-function jump(index){const cards=[...document.querySelectorAll('.card')];currentCard=Math.max(0,Math.min(index,cards.length-1));cards[currentCard]?.scrollIntoView({behavior:motionReduced?'instant':'smooth',block:'center'});}
-function routeScroll(){const cards=[...document.querySelectorAll('.card')];const middle=innerHeight*.5;let nearest=Infinity;cards.forEach((c,i)=>{const rect=c.getBoundingClientRect();const distance=Math.abs(rect.top+Math.min(rect.height/2,160)-middle);if(distance<nearest){nearest=distance;currentCard=i}});cards.forEach((c,i)=>c.classList.toggle('current',i===currentCard));[...routeMap.children].forEach((b,i)=>b.setAttribute('aria-current',String(i===currentCard)));const rect=$('track').getBoundingClientRect();$('track').style.setProperty('--route-progress',Math.max(0,Math.min(100,(middle-rect.top)/rect.height*100))+'%');const max=document.documentElement.scrollHeight-innerHeight;readingBar.style.width=(max>0?scrollY/max*100:0)+'%';backTop.classList.toggle('visible',scrollY>600)}
-const previousTimelineRender=render;render=function(){previousTimelineRender();currentCard=0;revealObserver?.disconnect();routeMap.replaceChildren();const cards=[...document.querySelectorAll('.card')];revealObserver=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('revealed');revealObserver.unobserve(e.target)}}),{threshold:.12});cards.forEach((card,i)=>{revealObserver.observe(card);const dot=document.createElement('button');dot.setAttribute('aria-label','Ir a '+data[day][i][0]+': '+data[day][i][1]);dot.title=data[day][i][0];dot.onclick=()=>jump(i);routeMap.append(dot);const button=card.querySelector('button');button.onpointermove=e=>{const r=button.getBoundingClientRect();button.style.setProperty('--mx',(e.clientX-r.left)/r.width*100+'%');button.style.setProperty('--my',(e.clientY-r.top)/r.height*100+'%')}});routeScroll()};
-startRoute.onclick=()=>jump(0);$('prev').onclick=()=>jump(currentCard-1);$('next').onclick=()=>jump(currentCard+1);$('track').addEventListener('keydown',e=>{if(e.target!==$('track'))return;if(['ArrowDown','ArrowRight','ArrowUp','ArrowLeft'].includes(e.key)){e.preventDefault();jump(currentCard+(['ArrowDown','ArrowRight'].includes(e.key)?1:-1))}});
-let framePending=false;window.addEventListener('scroll',()=>{if(!framePending){framePending=true;requestAnimationFrame(()=>{routeScroll();framePending=false})}},{passive:true});window.addEventListener('resize',routeScroll);
-const modalRoute=document.createElement('div');modalRoute.className='modal-route';const modalPrevious=document.createElement('button'),modalNext=document.createElement('button'),modalPosition=document.createElement('span');modalPrevious.textContent='← Anterior';modalNext.textContent='Siguiente →';modalRoute.append(modalPrevious,modalPosition,modalNext);$('editor').append(modalRoute);const priorOpen=open;open=function(i){priorOpen(i);modalPosition.textContent=String(i+1).padStart(2,'0')+' / '+String(data[day].length).padStart(2,'0');modalPrevious.disabled=i===0;modalNext.disabled=i===data[day].length-1};function modalJump(delta){const i=Number(selected.split('-')[1])+delta;$('editor').close();open(i)}modalPrevious.onclick=()=>modalJump(-1);modalNext.onclick=()=>modalJump(1);render();
-</script><script>(()=>{const drafts=[["El procesamiento del lenguaje natural permite analizar y generar texto en español. Su calidad depende del contexto, los datos y la evaluación de los resultados.","Exploraría clasificar comentarios y sugerencias en una aplicación, revisando manualmente los casos ambiguos.","El lenguaje tiene matices; una respuesta coherente no garantiza que sea correcta."],["Una IA responsable necesita considerar sesgos, transparencia y representación de distintos grupos. La calidad también debe evaluarse por su impacto en las personas.","Revisaría los datos y probaría las recomendaciones de Quantify Core con perfiles diversos, explicando sus límites.","La innovación debe acompañarse de decisiones justas y comprensibles para el usuario."],["Los LLM y los agentes pueden apoyar tareas de desarrollo, pero requieren objetivos claros, supervisión y comprobación de resultados.","Usaría agentes para proponer cambios pequeños, revisar diferencias y ejecutar pruebas antes de integrar su código.","Mi criterio como desarrollador sigue siendo necesario para comprender y validar cada solución."],["La ingeniería social aprovecha la confianza, la urgencia y la suplantación para obtener información o acceso.","Aplicaría verificación de identidad, autenticación multifactor y revisión de enlaces y permisos en mis proyectos.","La seguridad depende tanto de las personas y sus hábitos como del software."],["Integrar IA en un entorno real implica considerar datos, costos, privacidad, latencia y mantenimiento, además del modelo.","Crearía una integración mediante una API con manejo de errores, límites de uso y monitoreo.","Una demostración atractiva debe convertirse en un servicio confiable y medible."],["La navegación robótica multimodal combina información de distintas fuentes, como instrucciones en lenguaje natural y demostraciones.","Exploraría un prototipo de hardware y software que traduzca instrucciones limitadas en acciones verificables.","Comprender una instrucción y ejecutarla con seguridad son retos distintos que deben evaluarse por separado."],["El análisis de datos ayuda a tomar decisiones cuando parte de una pregunta clara y utiliza datos limpios e indicadores pertinentes.","Definiría indicadores de uso de Quantify Core y los visualizaría para identificar patrones sin confundir correlación con causalidad.","Una gráfica aporta valor cuando permite comprender un problema y decidir qué hacer."],["La sonrisa puede entenderse como una invitación a cuidar la actitud, la motivación y la forma de responder ante las dificultades.","Buscaría mantener una comunicación respetuosa con mi equipo y dividir los problemas grandes en pasos manejables.","Quiero que la presión académica no me haga perder de vista mis metas ni el trato hacia los demás."],["Un error 500 indica un fallo interno del servidor. Investigar su causa exige registros, contexto de la petición y seguimiento del impacto.","Añadiría registros estructurados, identificadores de petición y alertas, evitando exponer datos sensibles en los mensajes de error.","Resolver rápido importa, pero comprender la causa y evitar que se repita también."],["Analizar la marcha con IA puede apoyarse en datos de movimiento y entornos virtuales. Es necesario evaluar la calidad de las mediciones y el alcance del modelo.","Exploraría cómo visualizar señales de movimiento en un prototipo educativo, con consentimiento y protección de los datos.","Los resultados de un modelo sobre movimiento humano requieren interpretación y validación especializada."],["La inteligencia artificial reúne enfoques con capacidades y limitaciones diferentes. Su utilidad depende del problema y de cómo se evalúe.","Compararía una solución convencional con otra basada en IA antes de elegir la arquitectura de un proyecto.","No todos los problemas necesitan IA; elegir bien requiere objetivos y evidencia."],["La IA introduce nuevas oportunidades y riesgos de seguridad, por lo que debe integrarse con controles de acceso y protección de datos.","Revisaría permisos, validación de entradas, gestión de secretos y monitoreo de las integraciones de IA.","La protección debe planearse desde el diseño y mantenerse durante la operación."],["El aprendizaje automático en salud busca reconocer patrones que puedan apoyar tareas específicas. Los datos y la validación son decisivos.","Trabajaría con datos públicos y anonimizados en un ejercicio académico, separando entrenamiento y evaluación.","Un resultado prometedor en un conjunto de datos no equivale a una herramienta clínica validada."],["El diagnóstico aumentado por IA plantea apoyar al profesional con información adicional y resultados que puedan evaluarse.","Diseñaría interfaces que muestren el origen, la incertidumbre y los límites de una predicción en un prototipo.","La supervisión profesional y la responsabilidad sobre las decisiones son esenciales."],["La IA puede investigar patrones en señales relacionadas con el sueño y la apnea obstructiva, siempre con datos adecuados y validación.","Exploraría un ejercicio de análisis de series temporales con datos públicos, revisando ruido y calidad de las etiquetas.","Detectar un patrón automáticamente no sustituye la evaluación médica."],["Construir un modelo con Scikit-Learn requiere preparar los datos, separar conjuntos y establecer una referencia para comparar resultados.","Organizaría un pipeline de preprocesamiento y entrenamiento, evitando que información de evaluación se filtre al entrenamiento.","Una evaluación confiable comienza con la forma de preparar y separar los datos."],["La evaluación de modelos necesita métricas acordes al problema y revisión de errores. La generalización importa más que el rendimiento sobre datos conocidos.","Compararía varios modelos con validación cruzada y documentaría sus parámetros, resultados y limitaciones.","Un modelo más complejo no siempre ofrece la mejor solución."],["El título «EL FRENÓN» invita a reflexionar sobre los obstáculos, las pausas y la manera de retomar un objetivo. Esta interpretación requiere contrastarse con el contenido de la charla.","Definiría metas pequeñas y una rutina de seguimiento para sostener el avance académico y personal.","Una pausa puede servir para revisar el rumbo y volver a avanzar con mayor claridad."],["El título propone cuestionar cuánto comprendemos de la IA y distinguir su uso cotidiano de su funcionamiento y límites.","Explicaría con mis propias palabras qué hace una herramienta de IA antes de integrarla a un proyecto.","Usar una herramienta con frecuencia no significa comprender sus errores o sus riesgos."],["Los copilotos pueden apoyar ejercicios de programación y explicación de algoritmos si se utilizan para fortalecer el razonamiento.","Intentaría resolver primero un ejercicio, contrastaría mi solución con la propuesta de IA y comprobaría ambas con casos de prueba.","Quiero que la asistencia automática mejore mi comprensión del código."],["El título invita a pensar en la formación, la identidad académica y la manera de demostrar lo aprendido. La interpretación debe ajustarse a la charla real.","Fortalecería mi portafolio con proyectos, documentación y evidencia verificable de mis aportaciones.","Mi preparación se refleja en la calidad de mi trabajo y en mi disposición para seguir aprendiendo."],["El software y los datos se complementan: el código permite construir servicios y los datos ayudan a evaluar su funcionamiento y orientar mejoras.","Conectaría una API con indicadores de uso y visualizaciones útiles, cuidando la calidad y privacidad de la información.","Construir tecnología implica comprender el recorrido completo de la información."],["Un producto depende de las personas, los procesos de trabajo y la capacidad de aprender de la retroalimentación.","Mejoraría la coordinación del equipo con responsabilidades claras, revisiones frecuentes y prioridades compartidas.","Una solución técnica aporta más valor cuando responde a una necesidad y el equipo puede mantenerla."],["Un ecosistema digital conecta usuarios, plataformas, servicios y datos. Su funcionamiento depende de la interoperabilidad y de reglas claras.","Diseñaría integraciones mediante APIs documentadas, con autenticación y manejo de errores entre servicios.","La experiencia del usuario depende de cómo colaboran todos los componentes del sistema."]];let n=0;data.forEach((list,d)=>list.forEach((e,i)=>{const k=d+'-'+i;state.notes[k]??={};['learning','application','reflection'].forEach((f,j)=>{if(!String(state.notes[k][f]||'').trim())state.notes[k][f]=drafts[n][j]});n++}));if(!state.goal.trim()){state.goal='Aplicar lo aprendido en mis proyectos de software: integrar IA con criterio, mejorar la seguridad y documentar decisiones y pruebas. Quiero conectar el desarrollo de APIs, el análisis de datos y la integración de hardware con soluciones útiles y verificables.';$('goal').value=state.goal}save();const note=document.createElement('p');note.className='editorial-note';note.textContent='Notas de apoyo redactadas a partir de los títulos y temas de las actividades; no son una transcripción de las ponencias. Puedes editarlas para reflejar tu experiencia.';document.querySelector('.workspace nav').before(note);render()})();</script><script>const routeInfo=document.createElement('details');routeInfo.className='route-info';const summary=document.createElement('summary');summary.textContent='Sobre las notas y las asistencias';routeInfo.append(summary);document.querySelector('#days').before(routeInfo);document.querySelectorAll('.attendance-notice,.editorial-note').forEach(note=>routeInfo.append(note));</script></body></html>
+window.addEventListener('beforeprint',preparePrint);
+get('print').onclick=()=>{stop();preparePrint();window.print();};
+save();paint();
+</script>
+</body></html>
