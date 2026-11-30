@@ -6,7 +6,182 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.card{opacity:1;transform:none}}
 @media print{.route-controls,.reading-bar,.back-top,.modal-route{display:none!important}.intro:after{display:none}}
 </style><style>.congress-logo{width:105px;max-height:74px;object-fit:contain;background:#fff;border-radius:7px;padding:5px}.editorial-note{font-size:12px;line-height:1.7;color:var(--muted);border-left:2px solid var(--accent);padding:8px 14px;margin:16px 0 22px}@media(max-width:600px){.congress-logo{width:78px}}</style><style>
-header{padding:12px 5vw;background:#101f21}.brand img{width:96px;height:auto;background:white;padding:5px;border-radius:4px}.intro{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;margin:22px 0 0;padding:clamp(24px,4vw,55px);background:linear-gradient(115deg,#123d38,#172b32 64%,#452843);border-radius:16px 16px 0 0}.intro:after{display:none}.intro h1{font-size:clamp(35px,5.4vw,75px);margin:10px 0 22px}.poster{margin:0;padding:clamp(14px,2vw,32px);background:#fff;border-radius:10px;border-bottom:6px solid #b85680;box-shadow:0 15px 40px #0003;transform:rotate(-2deg)}.poster img{display:block;width:100%;height:auto}.explore{display:inline-block;color:#08271d;background:#80ecc0;text-decoration:none;border-radius:6px;padding:11px 15px;font-weight:700}.identity{border-radius:0 0 16px 16px;padding:15px 25px}.avatar{padding:9px}.workspace{padding:30px 0}.workspace .section-heading .eyebrow,.hint,.route-controls p{display:none}.section-heading h2{font-size:32px;margin:0 0 15px}.attendance-notice,.editorial-note{font-size:12px}.route-info{margin:8px 0 18px;color:#b7c7cb;font-size:13px}.route-info summary{cursor:pointer}.route-map button{width:18px;height:18px}.card .card-top{width:100%}.card.current button{background:linear-gradient(125deg,#173c36,#16252b)}@media(max-width:650px){.intro{grid-template-columns:1fr;gap:18px}.poster{grid-row:1;width:min(70%,240px);padding:12px}.brand img{width:72px}.intro h1 br{display:none}.intro h1 em:before{content:' '}.identity{gap:10px}.intro h1{font-size:36px}.route-map{flex-wrap:wrap}}@media print{header{display:none}.intro{background:white;color:black;display:flex}.poster{width:160px;box-shadow:none;transform:none}.explore{display:none}}</style></head><body>
+header{padding:12px 5vw;background:#101f21}.brand img{width:96px;height:auto;background:white;padding:5px;border-radius:4px}.intro{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;margin:22px 0 0;padding:clamp(24px,4vw,55px);background:linear-gradient(115deg,#123d38,#172b32 64%,#452843);border-radius:16px 16px 0 0}.intro:after{display:none}.intro h1{font-size:clamp(35px,5.4vw,75px);margin:10px 0 22px}.poster{margin:0;padding:clamp(14px,2vw,32px);background:#fff;border-radius:10px;border-bottom:6px solid #b85680;box-shadow:0 15px 40px #0003;transform:rotate(-2deg)}.poster img{display:block;width:100%;height:auto}.explore{display:inline-block;color:#08271d;background:#80ecc0;text-decoration:none;border-radius:6px;padding:11px 15px;font-weight:700}.identity{border-radius:0 0 16px 16px;padding:15px 25px}.avatar{padding:9px}.workspace{padding:30px 0}.workspace .section-heading .eyebrow,.hint,.route-controls p{display:none}.section-heading h2{font-size:32px;margin:0 0 15px}.attendance-notice,.editorial-note{font-size:12px}.route-info{margin:8px 0 18px;color:#b7c7cb;font-size:13px}.route-info summary{cursor:pointer}.route-map button{width:18px;height:18px}.card .card-top{width:100%}.card.current button{background:linear-gradient(125deg,#173c36,#16252b)}@media(max-width:650px){.intro{grid-template-columns:1fr;gap:18px}.poster{grid-row:1;width:min(70%,240px);padding:12px}.brand img{width:72px}.intro h1 br{display:none}.intro h1 em:before{content:' '}.identity{gap:10px}.intro h1{font-size:36px}.route-map{flex-wrap:wrap}}@media print{header{display:none}.intro{background:white;color:black;display:flex}.poster{width:160px;box-shadow:none;transform:none}.explore{display:none}}</style><style id="lavender-theme">
+/* Paleta editorial clara: índigo, violeta y coral. */
+:root {
+  color-scheme: light;
+  --bg: #f5f3fb;
+  --panel: #ffffff;
+  --ink: #252343;
+  --muted: #69677f;
+  --accent: #6550c5;
+  --line: #ded9ee;
+}
+body {
+  background-color: var(--bg);
+  background-image: radial-gradient(#a99bc532 .8px, transparent .8px);
+  color: var(--ink);
+}
+header {
+  background: #ffffffed;
+  border-bottom: 1px solid var(--line);
+  box-shadow: 0 4px 25px #43327508;
+}
+.brand { color: #302653; }
+.brand .year { color: #8556be; }
+.brand small { color: #77718a; }
+.brand img { border: 1px solid #eee8f4; background: white; }
+.tools button { background: #f8f6ff; border-color: #ded7ed; color: #483467; }
+.tools button:hover { background: #ede7fc; border-color: #8b74ce; }
+main { max-width: 1440px; }
+.intro {
+  background: linear-gradient(120deg, #e7ddfc 0%, #e7eafd 52%, #ffe6dc 100%);
+  border: 1px solid #e3d8ee;
+  border-bottom: 0;
+}
+.intro .eyebrow { color: #765597; }
+.intro h1 { color: #33265c; }
+.intro h1 em {
+  color: #7050ba;
+  background: linear-gradient(100deg, #6354bc, #a24b91);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.poster {
+  box-shadow: 0 16px 35px #61508c20;
+  border-bottom-color: #e59486;
+}
+.explore { background: #6550b9; color: white; box-shadow: 0 7px 18px #6548a72c; }
+.explore:hover { background: #503d9b; transform: translateY(-2px); }
+.identity {
+  background: #fff;
+  border-color: #e3d8ee;
+  box-shadow: 0 12px 28px #5740800a;
+}
+.avatar {
+  background: #f0eaff;
+  border-color: #cabce7;
+  color: #7656ad;
+}
+.identity .eyebrow { color: #946181; }
+.stats { border-color: #e7e0f0; }
+.stats strong { color: #8860b4; }
+nav {
+  background: #f5f3fbf2;
+  border-color: #ddd6ed;
+  backdrop-filter: blur(16px);
+}
+nav button { color: #756d86; }
+nav button:hover { color: #6547a7; background: #ece6fa; }
+nav button.active {
+  background: #e9e0fb;
+  color: #6341a3;
+  border-bottom-color: #9a6ec5;
+}
+.day-head .eyebrow { color: #a36379; }
+.day-head button, .route-controls > button {
+  background: white;
+  border-color: #dcd2ed;
+  color: #6a4b9d;
+}
+.route-controls > button:hover, .day-head button:hover { background: #eee6fc; }
+.route-controls p, .route-info, .attendance-notice, .editorial-note {
+  color: #736582;
+}
+.route-info summary { color: #78549a; }
+.route-map button {
+  background: #d4c7e8;
+  box-shadow: none;
+}
+.route-map button[aria-current=true] {
+  background: #b170a4;
+  box-shadow: 0 0 0 4px #eddfef;
+}
+.track:before {
+  background: linear-gradient(#d2b5e5, #d9c5ec 60%, #f0c3b8);
+}
+.track:after {
+  background: linear-gradient(#8c6bcc, #bc7aa5, #e5a08c);
+  box-shadow: 0 0 12px #a47ec433;
+}
+.card:before { background: #c7b6db; }
+.card:after {
+  background: #9f7bc6;
+  border-color: #e9dcf4;
+  box-shadow: 0 0 0 6px #f5f3fb;
+}
+.card.current:after {
+  background: #bd799f;
+  border-color: #f5dce8;
+  box-shadow: 0 0 0 6px #f5f3fb, 0 0 0 10px #d6badb55;
+}
+.card button {
+  background: linear-gradient(130deg, #fff, #fcfaff);
+  border: 1px solid #e0d8ed;
+  box-shadow: 0 8px 24px #4c34650a;
+}
+.card:nth-child(even) button { background: linear-gradient(130deg, #fff, #fff9f5); }
+.card.current button {
+  background: linear-gradient(130deg, #fff, #f2ecff);
+  border-color: #b296d6;
+  box-shadow: 0 12px 30px #7854a315;
+}
+.card button:hover { border-color: #b296d6; box-shadow: 0 18px 35px #6f468c20; }
+.card button:before {
+  background: radial-gradient(circle at var(--mx,50%) var(--my,50%), #c7b5f127, transparent 65%);
+}
+.card h3 { color: #352b4e; }
+.card-top > span:first-child { color: #98724f; }
+.card .tag {
+  color: #7b5a9c;
+  padding: 5px 8px;
+  background: #eee7f9;
+  border-radius: 5px;
+}
+.card .speaker { color: #7c7187; }
+.card-bottom { border-color: #eee5f1; color: #89689f; }
+.card .attendance { color: #8a688b; }
+.timeline-footer { color: #8c7b96; border-color: #dfd5e7; }
+.commit { border-color: #dfd5e7; }
+.commit .eyebrow { color: #aa7183; }
+.commit h2 { color: #58406e; }
+textarea {
+  color: #3e334e;
+  background: #fff;
+  border-color: #ded1e8;
+  box-shadow: inset 0 2px 5px #64437203;
+}
+textarea::placeholder { color: #9c8ca6; }
+textarea:focus { border-color: #a085c7; }
+dialog {
+  color: #3c2b4f;
+  background: #fffcff;
+  border-color: #d9c6e9;
+  box-shadow: 0 30px 100px #39244440;
+}
+dialog::backdrop { background: #34223f72; backdrop-filter: blur(7px); }
+dialog h2 { color: #65427f; }
+dialog .eyebrow { color: #aa7889; }
+dialog #modalspeaker { color: #8b7898; }
+.attendance-detail { background: #f7f0fb; border-color: #e8dcef; }
+.attendance-detail input { accent-color: #9564b3; }
+.attendance-detail p, label { color: #82708f; }
+.saved { color: #9a6b99; }
+#done { background: #8e62ac; color: #fff; }
+#done:hover { background: #754a95; }
+.modal-route button { background: #f7f0fb; color: #8b64a2; border-color: #e2d4e9; }
+button:disabled { opacity: .4; cursor: default; }
+.reading-bar { background: #b484bb; box-shadow: 0 0 12px #bd8ec766; }
+.back-top { background: #fff; color: #9064a3; border-color: #dcc9e7; box-shadow: 0 8px 25px #76518c20; }
+footer { color: #95809f; border-color: #e5d9eb; }
+footer a { color: #a17bac; }
+footer b { color: #cc9baf; }
+@media print {
+  body, .intro, .identity, .commit, textarea { background: white; color: #222; box-shadow: none; }
+  .intro h1 em { -webkit-text-fill-color: #44314f; }
+}
+</style></head><body>
 <header><a class="brand" href="#"><img src="./assets/next-utxj.png" alt="Segundo Congreso Internacional NEXT UTXJ 2026" width="4387" height="2060"><span>NEXT<span class="year">2026</span><small>BITÁCORA PERSONAL / UTXJ</small></span></a><div class="tools"><button id="export">↓ Descargar notas</button><button id="print">Imprimir / PDF ↗</button></div></header>
 <main><section class="intro"><div><p class="eyebrow">XICOTEPEC · 23 AL 27 DE NOVIEMBRE DE 2026</p><h1>Bitácora del<br><em>Congreso NEXT</em></h1><a class="explore" href="#days">Explorar la línea del tiempo ↓</a></div><figure class="poster"><img src="./assets/next-utxj.png" alt="Segundo Congreso Internacional NEXT UTXJ 2026" width="4387" height="2060"></figure></section>
 <section class="identity"><div class="avatar">AB<span>230592</span></div><div><p class="eyebrow">MI BITÁCORA</p><h2>Angel de Jesus Baños Tellez</h2><p>Ingeniería en Gestión y Desarrollo de Software</p></div><div class="stats"><strong id="total">00</strong><span>ACTIVIDADES CON NOTAS</span></div></section>
